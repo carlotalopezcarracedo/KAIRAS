@@ -30,7 +30,7 @@ const BlogPostErroresAutomatizar: React.FC = () => {
       </h2>
 
       <p>
-        Si el proceso es confuso en manual, también sera confuso automatizado.
+        Si el proceso es confuso en manual, también será confuso automatizado.
         Antes de crear un flujo, hay que saber que lo activa, que pasos tiene, quien decide y cuando termina.
       </p>
 
@@ -45,11 +45,11 @@ const BlogPostErroresAutomatizar: React.FC = () => {
 
       <p>
         Comprar una herramienta porque alguien la recomienda no garantiza nada.
-        La pregunta correcta es: que tarea repetitiva consume tiempo, se repite con frecuencia y tiene impacto real si mejora.
+        La pregunta correcta es: qué tarea repetitiva consume tiempo, se repite con frecuencia y tiene impacto real si mejora.
       </p>
 
       <p>
-        Esa es la base para decidir <a href="/blog/como-saber-que-proceso-automatizar-primero/" className="text-cyber-purple underline decoration-cyber-purple/50">que proceso automatizar primero</a>.
+        Esa es la base para decidir <a href="/blog/como-saber-que-proceso-automatizar-primero/" className="text-cyber-purple underline decoration-cyber-purple/50">qué proceso automatizar primero</a>.
         Herramienta después. Problema primero.
       </p>
 
@@ -64,7 +64,7 @@ const BlogPostErroresAutomatizar: React.FC = () => {
 
       <p>
         Antes de implementar, conviene revisar con el equipo:
-        que tareas se repiten, que datos se copian, que excepciones aparecen y que parte de la automatización debe seguir pasando por una persona.
+        qué tareas se repiten, qué datos se copian, qué excepciones aparecen y qué parte de la automatización debe seguir pasando por una persona.
       </p>
 
       <h2 className="text-xl sm:text-2xl font-black uppercase tracking-normal text-white pt-4">

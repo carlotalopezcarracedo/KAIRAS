@@ -40,7 +40,7 @@ const BlogPostInmobiliarias: React.FC = () => {
         <li>El lead pregunta por una vivienda concreta y nadie registra preferencias.</li>
         <li>La conversación queda en el móvil de una persona.</li>
         <li>No hay recordatorio para volver a contactar si no responde.</li>
-        <li>El equipo no sabe si ya se le envio información o visita.</li>
+        <li>El equipo no sabe si ya se le envió información o visita.</li>
         <li>Los leads de portales se mezclan con consultas de baja prioridad.</li>
       </ul>
 

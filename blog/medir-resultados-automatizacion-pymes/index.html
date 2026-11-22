@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es-ES" class="dark">
+<head>
+    <!-- kairas:head-tags:start (generado por scripts/sync-head-tags.mjs; no editar a mano) -->
+    <meta charset="utf-8" />
+    <script>
+    // Consent Mode v2: todo denegado por defecto. La CMP de Google (Privacidad y mensajes de
+    // AdSense) envía la actualización cuando la persona decide en su mensaje.
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    // API de Google Privacy & messaging: cola de llamadas segura antes de que cargue la CMP.
+    window.googlefc = window.googlefc || {};
+    window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+    // Botones «Gestionar cookies»: reabren el mensaje de consentimiento de Google
+    // (googlefc.showRevocationMessage). Si la CMP no llega a cargar, se explica qué hacer.
+    (function(w,d){
+      var MSG='No se ha podido abrir el panel de privacidad. Si usas un bloqueador de anuncios o de scripts, desactívalo para kairas.es y vuelve a intentarlo, o borra las cookies de este sitio desde tu navegador.';
+      function notice(btn,text){
+        var id=btn.getAttribute('aria-describedby'),el=id&&d.getElementById(id);
+        if(!el){
+          el=d.createElement('p');el.id='consent-status-'+Math.random().toString(36).slice(2,8);
+          el.setAttribute('role','status');
+          el.style.cssText='margin:.5rem 0 0;font-size:.75rem;line-height:1.5;color:#C7B2FF;max-width:22rem';
+          btn.insertAdjacentElement('afterend',el);btn.setAttribute('aria-describedby',el.id);
+        }
+        el.textContent=text;
+      }
+      d.addEventListener('click',function(e){
+        var btn=e.target&&e.target.closest?e.target.closest('[data-consent-manage]'):null;
+        if(!btn)return;
+        e.preventDefault();
+        var done=false;btn.setAttribute('aria-busy','true');
+        var timer=setTimeout(function(){if(done)return;done=true;btn.removeAttribute('aria-busy');notice(btn,MSG);},5000);
+        w.googlefc.callbackQueue.push(function(){
+          if(done)return;done=true;clearTimeout(timer);btn.removeAttribute('aria-busy');
+          try{w.googlefc.showRevocationMessage();}catch(err){notice(btn,MSG);}
+        });
+      });
+    })(window,document);
+    </script>
+    <meta name="google-adsense-account" content="ca-pub-6463295591692105" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6463295591692105" crossorigin="anonymous"></script>
+    <script>
+    // Google Tag Manager diferido: tras load (en tiempo ocioso) o en la primera interacción.
+    (function(w,d){
+      var loaded=false;w.dataLayer=w.dataLayer||[];
+      function loadGtm(){
+        if(loaded)return;loaded=true;
+        w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+        var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-NN5GPLSV';d.head.appendChild(j);
+      }
+      ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,loadGtm,{once:true,passive:true});});
+      w.addEventListener('load',function(){(w.requestIdleCallback||function(cb){setTimeout(cb,1500);})(loadGtm,{timeout:3000});});
+    })(window,document);
+    </script>
+    <!-- kairas:head-tags:end -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cómo medir el resultado de una automatización | KAIRAS</title>
+    <meta name="robots" content="index, follow" />
+    <meta name="description" content="Qué medir antes y después de automatizar un proceso, cómo tomar la línea base sin herramientas caras, qué indicadores sirven en una pyme y cuándo una automatización debe corregirse o apagarse." />
+    <meta name="author" content="Carlota López Carracedo" />
+    <meta name="theme-color" content="#8B5CF6" />
+    <link rel="canonical" href="https://kairas.es/blog/medir-resultados-automatizacion-pymes/" />
+    <link rel="alternate" type="text/markdown" hreflang="es" title="KAIRAS: respuestas en español" href="https://kairas.es/respuestas.md" />
+    <link rel="alternate" type="text/plain" title="KAIRAS llms.txt" href="https://kairas.es/llms.txt" />
+    <link rel="alternate" type="text/markdown" title="KAIRAS answer brief" href="https://kairas.es/answers.md" />
+    <link rel="alternate" type="text/markdown" title="KAIRAS open knowledge file" href="https://kairas.es/okf/index.md" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://kairas.es/blog/medir-resultados-automatizacion-pymes/" />
+    <meta property="og:title" content="Cómo medir si una automatización funciona: línea base, indicadores y revisión a 90 días" />
+    <meta property="og:description" content="Qué medir antes y después de automatizar un proceso, cómo tomar la línea base sin herramientas caras, qué indicadores sirven en una pyme y cuándo una automatización debe corregirse o apagarse." />
+    <meta property="og:image" content="https://kairas.es/og-kairas.webp" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="KAIRAS" />
+    <meta property="article:author" content="Carlota López Carracedo" />
+    <meta property="article:published_time" content="2026-11-22T00:00:00+01:00" />
+    <meta property="article:modified_time" content="2026-11-22T00:00:00+01:00" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Cómo medir el resultado de una automatización" />
+    <meta name="twitter:description" content="Qué medir antes y después de automatizar un proceso, cómo tomar la línea base sin herramientas caras, qué indicadores sirven en una pyme y cuándo una automatización debe corregirse o apagarse." />
+    <meta name="twitter:image" content="https://kairas.es/og-kairas.webp" />
+    <meta name="twitter:site" content="@kairas_ai" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" />
+    <meta property="og:image:alt" content="Identidad visual de KAIRAS, automatización e IA para pymes" />
+    <meta name="twitter:image:alt" content="Identidad visual de KAIRAS, automatización e IA para pymes" />
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[{"@id":"https://kairas.es/#organization","@type":["Organization","ProfessionalService"],"name":"KAIRAS","alternateName":"Kairas","url":"https://kairas.es/","logo":"https://kairas.es/logos_KAIRAS_ISOLOGO_HORIZONTAL_NEGRO.png","image":"https://kairas.es/og-kairas.webp","email":"carlota.kairas@gmail.com","telephone":"+34 622 262 076","sameAs":["https://www.linkedin.com/company/kairas-ai/","https://www.instagram.com/kairas.ai/","https://www.linkedin.com/in/carlota-l%C3%B3pez-carracedo-562ab1220/"],"description":"KAIRAS ayuda a pymes de servicios a automatizar procesos, WhatsApp, CRM, seguimiento de clientes y tareas operativas con IA aplicada y control humano.","founder":{"@id":"https://kairas.es/#carlota-lopez-carracedo"},"foundingDate":"2026-07","foundingLocation":{"@type":"Place","name":"Galicia, España"},"subjectOf":[{"@type":"NewsArticle","headline":"Carlota López acerca la inteligencia artificial a pequeñas y medianas empresas","url":"https://www.farodevigo.es/deza-tabeiros-montes/2026/08/05/carlota-lopez-acerca-inteligencia-artificial-a-pequenas-medianas-empresas-133124217.html","datePublished":"2026-08-05","publisher":{"@type":"Organization","name":"Faro de Vigo","url":"https://www.farodevigo.es/"}},{"@type":"RadioEpisode","name":"Entrevista sobre KAIRAS, automatización e inteligencia artificial aplicada a pymes","url":"https://kairas.es/prensa/","datePublished":"2026-08-14","publisher":{"@type":"Organization","name":"Radio Estrada"}}],"areaServed":[{"@type":"AdministrativeArea","name":"Galicia"},{"@type":"Country","name":"España"},{"@type":"City","name":"Vigo"},{"@type":"City","name":"Pontevedra"},{"@type":"City","name":"Santiago de Compostela"},{"@type":"City","name":"A Coruña"},{"@type":"City","name":"Ourense"},{"@type":"City","name":"Lugo"}],"knowsAbout":["automatización de procesos","inteligencia artificial aplicada a pymes","automatización con IA","CRM para pymes","seguimiento de clientes","automatización de WhatsApp","automatización de clínicas","optimización operativa","integración de herramientas","no-code automation","datos operativos para pymes"],"contactPoint":[{"@type":"ContactPoint","email":"carlota.kairas@gmail.com","telephone":"+34 622 262 076","contactType":"consultoría y automatización","areaServed":"ES","availableLanguage":["Spanish","es-ES"]}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios KAIRAS","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Servicios de automatización para pymes","url":"https://kairas.es/servicios/","serviceType":["automatización de procesos","automatización de WhatsApp","CRM y seguimiento de clientes","automatización con IA","optimización operativa"]}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automatización de procesos para pymes","url":"https://kairas.es/automatizacion-procesos/","serviceType":["automatización de procesos","reducción de tareas manuales","integración de herramientas","sistemas operativos para pymes"]}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automatización para empresas en Galicia","url":"https://kairas.es/automatizacion-empresas-galicia/","serviceType":["automatización de empresas","automatización de procesos en Galicia","consultoría de automatización","IA aplicada a pymes gallegas"]}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"IA para empresas de servicios","url":"https://kairas.es/ia-empresas/","serviceType":["inteligencia artificial para empresas","automatización con IA","asistentes de IA","clasificación y resumen con IA"]}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Optimización operativa para pymes","url":"https://kairas.es/optimizacion-operativa-pymes/","serviceType":["optimización operativa","mejora de procesos","reducción de carga manual","priorización de automatizaciones"]}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automatización de WhatsApp para empresas","url":"https://kairas.es/automatizacion-whatsapp-empresas/","serviceType":["automatización de WhatsApp","atención al cliente automatizada","cualificación de consultas","seguimiento comercial por WhatsApp"]}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"CRM y seguimiento de clientes para pymes","url":"https://kairas.es/crm-pymes-seguimiento-clientes/","serviceType":["CRM para pymes","seguimiento de leads","automatización comercial","reactivación de oportunidades"]}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automatización para clínicas","url":"https://kairas.es/automatizacion-clinicas/","serviceType":["automatización de clínicas","recordatorios de citas","seguimiento de pacientes","automatización de agenda"]}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Sistema de seguimiento para centros de estética","url":"https://kairas.es/centros-estetica/","serviceType":["seguimiento de valoraciones","automatización para centros de estética","recordatorios y consultas","medición de fugas comerciales"]}}]}},{"@id":"https://kairas.es/#carlota-lopez-carracedo","@type":"Person","name":"Carlota López Carracedo","url":"https://kairas.es/sobre-carlota/","image":"https://kairas.es/og-kairas.webp","sameAs":["https://www.linkedin.com/in/carlota-l%C3%B3pez-carracedo-562ab1220/"],"worksFor":{"@id":"https://kairas.es/#organization"},"jobTitle":"Fundadora de KAIRAS","homeLocation":{"@type":"Place","name":"Galicia, España"},"knowsAbout":["automatización de procesos","inteligencia artificial aplicada a pymes","automatización con IA","CRM para pymes","seguimiento de clientes","automatización de WhatsApp","automatización de clínicas","optimización operativa","integración de herramientas","no-code automation","datos operativos para pymes"],"subjectOf":[{"@type":"NewsArticle","headline":"Carlota López acerca la inteligencia artificial a pequeñas y medianas empresas","url":"https://www.farodevigo.es/deza-tabeiros-montes/2026/08/05/carlota-lopez-acerca-inteligencia-artificial-a-pequenas-medianas-empresas-133124217.html","datePublished":"2026-08-05","publisher":{"@type":"Organization","name":"Faro de Vigo","url":"https://www.farodevigo.es/"},"about":{"@id":"https://kairas.es/#carlota-lopez-carracedo"}},{"@type":"RadioEpisode","name":"Entrevista sobre KAIRAS, automatización e inteligencia artificial aplicada a pymes","url":"https://kairas.es/prensa/","datePublished":"2026-08-14","publisher":{"@type":"Organization","name":"Radio Estrada"},"about":{"@id":"https://kairas.es/#carlota-lopez-carracedo"}}]},{"@id":"https://kairas.es/#website","@type":"WebSite","name":"KAIRAS","url":"https://kairas.es/","inLanguage":"es-ES","publisher":{"@id":"https://kairas.es/#organization"},"about":{"@id":"https://kairas.es/#organization"}},{"@id":"https://kairas.es/blog/#blog","@type":"Blog","name":"Blog KAIRAS","url":"https://kairas.es/blog/","inLanguage":"es-ES","isPartOf":{"@id":"https://kairas.es/#website"},"publisher":{"@id":"https://kairas.es/#organization"},"author":{"@id":"https://kairas.es/#carlota-lopez-carracedo"},"about":[{"@type":"Thing","name":"automatización de procesos"},{"@type":"Thing","name":"inteligencia artificial aplicada a pymes"},{"@type":"Thing","name":"automatización con IA"},{"@type":"Thing","name":"CRM para pymes"},{"@type":"Thing","name":"seguimiento de clientes"},{"@type":"Thing","name":"automatización de WhatsApp"},{"@type":"Thing","name":"automatización de clínicas"},{"@type":"Thing","name":"optimización operativa"},{"@type":"Thing","name":"integración de herramientas"},{"@type":"Thing","name":"no-code automation"},{"@type":"Thing","name":"datos operativos para pymes"}]},{"@id":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/#webpage","@type":"WebPage","url":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/","name":"Cómo medir el resultado de una automatización","description":"Qué medir antes y después de automatizar un proceso, cómo tomar la línea base sin herramientas caras, qué indicadores sirven en una pyme y cuándo una automatización debe corregirse o apagarse.","inLanguage":"es-ES","isPartOf":{"@id":"https://kairas.es/#website"},"about":[{"@type":"Thing","name":"automatización de procesos"},{"@type":"Thing","name":"inteligencia artificial aplicada a pymes"},{"@type":"Thing","name":"automatización con IA"},{"@type":"Thing","name":"CRM para pymes"},{"@type":"Thing","name":"seguimiento de clientes"},{"@type":"Thing","name":"automatización de WhatsApp"},{"@type":"Thing","name":"automatización de clínicas"},{"@type":"Thing","name":"optimización operativa"},{"@type":"Thing","name":"integración de herramientas"},{"@type":"Thing","name":"no-code automation"}],"breadcrumb":{"@id":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://kairas.es/og-kairas.webp"},"mainEntity":{"@id":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/#article"}},{"@type":"BlogPosting","headline":"Cómo medir si una automatización funciona: línea base, indicadores y revisión a 90 días","description":"Qué medir antes y después de automatizar un proceso, cómo tomar la línea base sin herramientas caras, qué indicadores sirven en una pyme y cuándo una automatización debe corregirse o apagarse.","url":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/","datePublished":"2026-11-22T00:00:00+01:00","dateModified":"2026-11-22T00:00:00+01:00","author":{"@id":"https://kairas.es/#carlota-lopez-carracedo"},"publisher":{"@id":"https://kairas.es/#organization"},"image":{"@type":"ImageObject","url":"https://kairas.es/og-kairas.webp"},"inLanguage":"es-ES","keywords":["medir automatización","indicadores automatización pyme","resultados automatización","kpi automatización procesos","evaluar automatización"],"@id":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/#article","mainEntityOfPage":{"@id":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/#webpage"},"isPartOf":{"@id":"https://kairas.es/blog/#blog"},"about":[{"@type":"Thing","name":"medir automatización"},{"@type":"Thing","name":"indicadores automatización pyme"},{"@type":"Thing","name":"resultados automatización"},{"@type":"Thing","name":"kpi automatización procesos"},{"@type":"Thing","name":"evaluar automatización"},{"@type":"Thing","name":"automatización de procesos"},{"@type":"Thing","name":"inteligencia artificial aplicada a pymes"},{"@type":"Thing","name":"automatización con IA"},{"@type":"Thing","name":"CRM para pymes"},{"@type":"Thing","name":"seguimiento de clientes"}],"audience":{"@type":"BusinessAudience","audienceType":"pymes de servicios en Galicia y España"},"articleSection":"Guías","wordCount":1689},{"@type":"FAQPage","@id":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/#faq","mainEntity":[{"@type":"Question","name":"¿Cuánto tiempo hay que esperar para saber si una automatización funciona?","acceptedAnswer":{"@type":"Answer","text":"A los 30 días se puede comprobar que el flujo hace lo previsto y que el equipo lo usa. Para comparar resultados con la situación anterior conviene esperar unos 90 días, o el tiempo necesario para que el proceso acumule un volumen comparable al de la línea base."}},{"@type":"Question","name":"¿Qué indicadores debe medir una pyme después de automatizar?","acceptedAnswer":{"@type":"Answer","text":"Uno o dos de cada tipo: eficiencia (tiempo dedicado), velocidad (tiempo de respuesta o de ciclo), calidad (errores y olvidos), resultado de negocio (citas asistidas, presupuestos aceptados, cobros) y experiencia del cliente y del equipo."}},{"@type":"Question","name":"¿Cómo tomo la línea base si no tengo datos?","acceptedAnswer":{"@type":"Answer","text":"Registrando dos o tres semanas de actividad normal en una hoja sencilla: cuántos casos entran, cuánto se tarda en cada uno cronometrando una muestra, cuánto pasa hasta la respuesta y qué casos se pierden o tienen errores."}},{"@type":"Question","name":"¿Cuándo conviene apagar una automatización?","acceptedAnswer":{"@type":"Answer","text":"Cuando a los 90 días no mejora el indicador que justificaba el proyecto y la corrección no es sencilla, o cuando empeora algo importante, como la experiencia del cliente o la calidad de los datos. Volver al procedimiento anterior mientras se rediseña es una decisión razonable."}}],"inLanguage":"es-ES","isPartOf":{"@id":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/#webpage"},"about":{"@id":"https://kairas.es/#organization"}},{"@id":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://kairas.es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://kairas.es/blog/"},{"@type":"ListItem","position":3,"name":"Cómo medir el resultado de una automatización","item":"https://kairas.es/blog/medir-resultados-automatizacion-pymes/"}]}]}
+    </script>
+</head>
+<body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NN5GPLSV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <a href="#main-content" id="skip-to-main">Saltar al contenido principal</a>
+    <div id="root" data-page="blog-medir-resultados-automatizacion"><main id="main-content" style="background:#0d0d12;color:#fff;font-family:'Plus Jakarta Sans',sans-serif;padding:6rem 1.5rem 4rem"><article style="max-width:42rem;margin:0 auto"><h1 style="font-size:clamp(1.9rem,5vw,2.8rem);font-weight:900;line-height:1.05;letter-spacing:0;margin:0 0 1rem">Cómo medir si una automatización funciona: línea base, indicadores y revisión a 90 días</h1><p style="color:#94a3b8;line-height:1.8">Para saber si una automatización funciona hay que medir el mismo proceso antes y después, con los mismos criterios. Se anotan dos o tres semanas de línea base (volumen, tiempo dedicado, tiempo de respuesta y errores), se fija un objetivo concreto y se revisa a los 30 y a los 90 días. Si el indicador no mejora, se corrige el flujo o se apaga.</p></article></main></div>
+    <script type="module" src="/pages/entry.tsx"></script>
+</body>
+</html>

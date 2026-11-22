@@ -128,6 +128,55 @@ const Galicia: React.FC = () => {
           </div>
         </section>
 
+        {/* Where to start: absorbe las antiguas guías locales de Vigo, Pontevedra y «pyme gallega» */}
+        <section className="py-32 px-6" aria-labelledby="galicia-empezar">
+          <div className="max-w-4xl mx-auto">
+            <p className="text-xs font-bold tracking-[0.4em] uppercase text-cyber-purple mb-4">Por dónde empezar</p>
+            <h2 id="galicia-empezar" className="scroll-mt-32 text-4xl sm:text-5xl font-black tracking-tighter uppercase mb-8 leading-tight">
+              Qué procesos suelen dar retorno antes en una pyme de servicios
+            </h2>
+            <div className="space-y-6 text-lg text-slate-400 font-light leading-relaxed">
+              <p>
+                Da igual que el negocio esté en Vigo, Pontevedra, Santiago o Lugo: el primer proceso que conviene ordenar no depende de la ciudad, sino de dónde se repite el trabajo y dónde un retraso cuesta clientes. En equipos pequeños con mucho trato directo, ese punto casi siempre está cerca de la agenda, los mensajes y el seguimiento.
+              </p>
+              <ol className="space-y-4 list-none pl-0">
+                {[
+                  ['Primera respuesta', 'Registrar y clasificar las consultas que llegan por web, WhatsApp o teléfono para que ninguna se quede sin dueño. Un cliente potencial que espera un día suele haber preguntado ya a otra empresa.'],
+                  ['Agenda y recordatorios', 'Confirmar citas, visitas o sesiones sin llamadas repetidas y saber qué hacer cuando alguien no contesta. Sirve igual para una clínica, una academia o una instaladora.'],
+                  ['Seguimiento de presupuestos', 'Que cada propuesta enviada tenga fecha de revisión y responsable. Muchas empresas preparan bien el presupuesto y lo pierden en el silencio posterior.'],
+                  ['Documentación pendiente', 'Pedir archivos o datos que faltan con mensajes claros y trazabilidad, en lugar de perseguirlos uno a uno por correo.'],
+                  ['Traspaso de datos entre herramientas', 'Si alguien copia a mano datos de WhatsApp al calendario, al CRM o a una hoja de cálculo, ese puente manual es un buen candidato: se repite, genera errores y no aporta criterio.'],
+                ].map(([title, desc], i) => (
+                  <li key={title} className="glass-card p-6 rounded-2xl border-white/10">
+                    <span className="text-xs font-mono text-cyber-purple tracking-widest mr-3">{String(i + 1).padStart(2, '0')}</span>
+                    <strong className="text-white font-bold">{title}.</strong>{' '}
+                    <span className="text-base">{desc}</span>
+                  </li>
+                ))}
+              </ol>
+              <h3 className="text-2xl font-black tracking-tight uppercase text-white pt-6">Lo que no conviene automatizar primero</h3>
+              <p>
+                Los procesos de baja frecuencia, los que cambian cada semana y los que exigen mucha interpretación humana suelen esperar. Si un proceso es confuso cuando se hace a mano, automatizarlo solo lo vuelve confuso más rápido: primero hay que decidir quién responde, qué datos se registran y qué pasa después de cada contacto. Tampoco compensan las automatizaciones «vistosas» que no mueven ningún indicador.
+              </p>
+              <h3 className="text-2xl font-black tracking-tight uppercase text-white pt-6">Qué medir para saber si ha funcionado</h3>
+              <ul className="list-disc pl-6 space-y-2 text-base">
+                <li>Tiempo medio hasta la primera respuesta a una consulta.</li>
+                <li>Porcentaje de leads o clientes con siguiente paso y responsable asignado.</li>
+                <li>Presupuestos abiertos sin seguimiento programado.</li>
+                <li>Horas semanales dedicadas a copiar datos entre herramientas.</li>
+                <li>Citas, documentos o pagos pendientes detectados tarde.</li>
+              </ul>
+              <p>
+                Conviene anotar estos valores antes de cambiar nada. Si después de unas semanas no mejoran, lo más probable es que se haya automatizado el tramo equivocado o que el proceso no estuviera bien definido. Para elegir con más detalle, la guía sobre{' '}
+                <a href="/blog/como-saber-que-proceso-automatizar-primero/" className="text-cyber-purple underline decoration-cyber-purple/50">cómo saber qué proceso automatizar primero</a>{' '}
+                resume el criterio en cuatro preguntas (frecuencia, coste del fallo, dependencia de personas y facilidad de implantación), y la{' '}
+                <a href="/calculadora-tareas-manuales/" className="text-cyber-purple underline decoration-cyber-purple/50">calculadora de tareas manuales</a>{' '}
+                ayuda a estimar cuántas horas al año consume cada tarea.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Presence */}
         <section className="py-32 px-6">
           <div className="max-w-7xl mx-auto">
@@ -139,8 +188,6 @@ const Galicia: React.FC = () => {
                 </h2>
                 <p className="text-lg text-slate-400 font-light leading-relaxed mb-6">
                   La mayor parte del trabajo es en remoto: diagnóstico, diseño, implementación y seguimiento se pueden hacer con la misma calidad sin necesidad de presencia física. Para quien prefiere el trato cara a cara, trabajo con negocios en toda Galicia.
-                </p>
-                <p className="text-lg text-slate-400 font-light leading-relaxed">
                 </p>
               </div>
               <div className="grid grid-cols-2 gap-4">
@@ -212,6 +259,7 @@ const Galicia: React.FC = () => {
               <span className="text-cyber-purple italic">Y de dónde está perdiendo tiempo.</span>
             </h2>
             <p className="text-lg text-slate-400 font-light mb-12 max-w-xl mx-auto">
+              Cuéntame qué tarea se repite cada semana en tu negocio y te diré si merece la pena automatizarla, por dónde empezaría y qué habría que medir.
             </p>
             <a href="/contacto/" className="inline-flex items-center justify-center gap-3 bg-white text-black px-12 py-6 rounded-xl font-black text-sm tracking-widest uppercase hover:shadow-[0_0_40px_rgba(255,255,255,0.3)] hover:scale-105 transition-all">
               Solicitar diagnóstico gratuito

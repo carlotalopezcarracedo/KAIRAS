@@ -5,7 +5,7 @@ const BlogPostWhatsAppCRM: React.FC = () => {
   return (
     <BlogPostLayout
       tags={['WhatsApp', 'CRM', 'Integracion']}
-      title="Como conectar WhatsApp con tu CRM sin crear más trabajo al equipo"
+      title="Cómo conectar WhatsApp con tu CRM sin crear más trabajo al equipo"
       dateLabel="19 mayo 2026"
       readTime="8 min de lectura"
       ctaEyebrow="WhatsApp y CRM no se hablan en tu negocio?"

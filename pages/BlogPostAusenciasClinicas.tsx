@@ -203,7 +203,7 @@ const BlogPostAusenciasClinicas: React.FC = () => {
               </p>
 
               <p>
-                Error dos: automatizar confirmaciones, pero no definir que pasa cuando no hay respuesta.
+                Error dos: automatizar confirmaciones, pero no definir qué pasa cuando no hay respuesta.
                 Sin regla de escalado, el sistema se queda corto justo en los casos de mayor riesgo.
               </p>
 
@@ -214,7 +214,7 @@ const BlogPostAusenciasClinicas: React.FC = () => {
               </p>
 
               <p>
-                Un ajuste pequeño en el momento de envio puede mover mucho resultado.
+                Un ajuste pequeño en el momento de envío puede mover mucho resultado.
                 Por eso conviene revisar datos cada semana al principio y afinar rápido,
                 en lugar de esperar meses para corregir una secuencia que ya sabias que no estaba cerrando bien.
               </p>

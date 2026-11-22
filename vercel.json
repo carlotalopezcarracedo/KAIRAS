@@ -41,6 +41,37 @@
       ]
     },
     {
+      "source": "/ads.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/(llms\\.txt|llms-full\\.txt|answers\\.md|respuestas\\.md|pricing\\.md)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/okf/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
       "source": "/:path*.(mp3)",
       "headers": [
         {
@@ -51,6 +82,36 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/blog/automatizacion-empresas-vigo-pymes-servicios",
+      "destination": "/automatizacion-empresas-galicia/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizacion-empresas-vigo-pymes-servicios/",
+      "destination": "/automatizacion-empresas-galicia/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizacion-procesos-pontevedra-pymes-servicios",
+      "destination": "/automatizacion-empresas-galicia/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizacion-procesos-pontevedra-pymes-servicios/",
+      "destination": "/automatizacion-empresas-galicia/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizacion-empresas-galicia-procesos-retorno",
+      "destination": "/automatizacion-empresas-galicia/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatizacion-empresas-galicia-procesos-retorno/",
+      "destination": "/automatizacion-empresas-galicia/",
+      "permanent": true
+    },
     {
       "source": "/automatizacion-seguimiento-clientes",
       "destination": "/crm-pymes-seguimiento-clientes/",

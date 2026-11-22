@@ -44,7 +44,7 @@ const ARTICLES: Record<string, Article> = {
 
         <p>
           Muchas empresas buscan "Kit Digital automatización IA" porque quieren aprovechar una oportunidad de
-          digitalización. Tiene sentido, pero conviene bajar la decisión a tierra: que proceso se repite, que datos
+          digitalización. Tiene sentido, pero conviene bajar la decisión a tierra: qué proceso se repite, qué datos
           entran, que herramienta lo sostiene y donde debe intervenir una persona.
         </p>
 
@@ -77,7 +77,7 @@ const ARTICLES: Record<string, Article> = {
 
         <p>
           Antes de pedir presupuestos, conviene leer
-          {' '}<a href="/blog/como-saber-que-proceso-automatizar-primero/" className={linkClass}>como saber que proceso automatizar primero</a>
+          {' '}<a href="/blog/como-saber-que-proceso-automatizar-primero/" className={linkClass}>cómo saber qué proceso automatizar primero</a>
           {' '}y la guía de
           {' '}<a href="/blog/tipos-automatizacion-empresa-reglas-ia-rpa/" className={linkClass}>diferencia entre digitalización, automatización e IA</a>.
           Así evitas comprar una solución que digitaliza una parte pero deja el seguimiento igual de manual.
@@ -91,7 +91,7 @@ const ARTICLES: Record<string, Article> = {
           <li>Decide que se automatiza y que queda con revisión humana.</li>
           <li>Valora si la solución se integra con CRM, email, calendario, WhatsApp o documentos.</li>
           <li>Pregunta por mantenimiento, permisos, trazabilidad y plan de fallo.</li>
-          <li>Contrasta la categoria de ayuda con la convocatoria vigente antes de firmar.</li>
+          <li>Contrasta la categoría de ayuda con la convocatoria vigente antes de firmar.</li>
         </ul>
 
         <p>
@@ -176,7 +176,7 @@ const ARTICLES: Record<string, Article> = {
 
         <h3 className={questionClass}>¿Kit Digital sirve para automatización con IA?</h3>
         <p>
-          Puede servir si el proyecto encaja en una categoria vigente de digitalización y resuelve un proceso real.
+          Puede servir si el proyecto encaja en una categoría vigente de digitalización y resuelve un proceso real.
           Conviene confirmar siempre las condiciones oficiales antes de contratar o solicitar la ayuda.
         </p>
 

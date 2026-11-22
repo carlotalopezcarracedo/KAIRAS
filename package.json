@@ -8,6 +8,8 @@
     "guides": "node scripts/sync-guides.mjs",
     "diagrams": "node scripts/build-guide-diagrams.mjs",
     "aeo": "node scripts/optimize-aeo-geo.mjs",
+    "heads": "node scripts/sync-head-tags.mjs",
+    "heads:check": "node scripts/sync-head-tags.mjs --check",
     "build": "npm run guides && npm run aeo && npm run llms && npm run sitemap && vite build && npm run prerender && npm run validate:dist",
     "prerender": "node scripts/prerender.mjs",
     "validate:dist": "node scripts/validate-aeo-geo.mjs --dist",

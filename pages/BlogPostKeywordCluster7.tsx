@@ -53,7 +53,7 @@ const ARTICLES: Record<string, Article> = {
         <p className={answerClass}>
           Usar HubSpot con IA en una pyme significa apoyarse en CRM, automatizaciones y asistencia inteligente para
           ordenar contactos, conversaciones, tareas y oportunidades. El valor no está en tener más datos, sino en
-          convertirlos en seguimiento claro: quien responde, cuando insiste y que información falta.
+          convertirlos en seguimiento claro: quién responde, cuándo se insiste y qué información falta.
         </p>
 
         <p>
@@ -88,7 +88,7 @@ const ARTICLES: Record<string, Article> = {
 
         <p>
           El CRM puede recordar, organizar y sugerir. Pero alguien debe decidir que estados existen, que significa
-          un lead cualificado, cuando se insiste, cuando se para y que datos son obligatorios antes de preparar una
+          un lead cualificado, cuándo se insiste, cuándo se para y qué datos son obligatorios antes de preparar una
           propuesta.
         </p>
 

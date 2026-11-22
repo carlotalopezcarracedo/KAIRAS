@@ -1,7 +1,67 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="es" class="dark">
   <head>
-    <meta charset="UTF-8" />
+    <!-- kairas:head-tags:start (generado por scripts/sync-head-tags.mjs; no editar a mano) -->
+    <meta charset="utf-8" />
+    <script>
+    // Consent Mode v2: todo denegado por defecto. La CMP de Google (Privacidad y mensajes de
+    // AdSense) envía la actualización cuando la persona decide en su mensaje.
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    // API de Google Privacy & messaging: cola de llamadas segura antes de que cargue la CMP.
+    window.googlefc = window.googlefc || {};
+    window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+    // Botones «Gestionar cookies»: reabren el mensaje de consentimiento de Google
+    // (googlefc.showRevocationMessage). Si la CMP no llega a cargar, se explica qué hacer.
+    (function(w,d){
+      var MSG='No se ha podido abrir el panel de privacidad. Si usas un bloqueador de anuncios o de scripts, desactívalo para kairas.es y vuelve a intentarlo, o borra las cookies de este sitio desde tu navegador.';
+      function notice(btn,text){
+        var id=btn.getAttribute('aria-describedby'),el=id&&d.getElementById(id);
+        if(!el){
+          el=d.createElement('p');el.id='consent-status-'+Math.random().toString(36).slice(2,8);
+          el.setAttribute('role','status');
+          el.style.cssText='margin:.5rem 0 0;font-size:.75rem;line-height:1.5;color:#C7B2FF;max-width:22rem';
+          btn.insertAdjacentElement('afterend',el);btn.setAttribute('aria-describedby',el.id);
+        }
+        el.textContent=text;
+      }
+      d.addEventListener('click',function(e){
+        var btn=e.target&&e.target.closest?e.target.closest('[data-consent-manage]'):null;
+        if(!btn)return;
+        e.preventDefault();
+        var done=false;btn.setAttribute('aria-busy','true');
+        var timer=setTimeout(function(){if(done)return;done=true;btn.removeAttribute('aria-busy');notice(btn,MSG);},5000);
+        w.googlefc.callbackQueue.push(function(){
+          if(done)return;done=true;clearTimeout(timer);btn.removeAttribute('aria-busy');
+          try{w.googlefc.showRevocationMessage();}catch(err){notice(btn,MSG);}
+        });
+      });
+    })(window,document);
+    </script>
+    <meta name="google-adsense-account" content="ca-pub-6463295591692105" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6463295591692105" crossorigin="anonymous"></script>
+    <script>
+    // Google Tag Manager diferido: tras load (en tiempo ocioso) o en la primera interacción.
+    (function(w,d){
+      var loaded=false;w.dataLayer=w.dataLayer||[];
+      function loadGtm(){
+        if(loaded)return;loaded=true;
+        w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+        var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-NN5GPLSV';d.head.appendChild(j);
+      }
+      ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,loadGtm,{once:true,passive:true});});
+      w.addEventListener('load',function(){(w.requestIdleCallback||function(cb){setTimeout(cb,1500);})(loadGtm,{timeout:3000});});
+    })(window,document);
+    </script>
+    <!-- kairas:head-tags:end -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pol&iacute;tica de Cookies y Consentimiento | KAIRAS</title>
     <meta name="robots" content="index, follow" />
@@ -113,6 +173,7 @@
             <a href="/privacidad/" class="text-white/70 hover:text-white transition-colors">Privacidad</a>
             <a href="/cookies/" class="text-cyber-purple">Cookies</a>
             <a href="/accesibilidad/" class="text-white/70 hover:text-white transition-colors">Accesibilidad</a>
+            <button type="button" data-consent-manage class="text-white/70 hover:text-white transition-colors">Gestionar cookies</button>
           </nav>
         </header>
 
@@ -138,81 +199,135 @@
           </section>
 
           <section>
-            <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">2. Tipos de cookies</h2>
+            <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">2. Tipos de cookies que usa este sitio</h2>
             <ul class="mt-3 list-disc pl-5 space-y-2 leading-relaxed">
-              <li><strong class="text-white">Cookies técnicas:</strong> necesarias para el funcionamiento básico del sitio. No requieren consentimiento previo.</li>
-              <li><strong class="text-white">Cookies de preferencias:</strong> guardan ajustes de experiencia de usuario. Requieren consentimiento.</li>
-              <li><strong class="text-white">Cookies analíticas:</strong> permiten medir uso y rendimiento. Requieren consentimiento.</li>
-              <li><strong class="text-white">Cookies publicitarias:</strong> utilizadas para mostrar publicidad personalizada. No se emplean en este sitio.</li>
+              <li><strong>Técnicas:</strong> necesarias para que el sitio funcione y para recordar tu decisión sobre cookies en la plataforma de consentimiento de Google. No requieren consentimiento.</li>
+              <li><strong>Analíticas:</strong> Google Analytics, a través de Google Tag Manager, para saber qué páginas se visitan y mejorar los contenidos. Solo se activan si las aceptas.</li>
+              <li><strong>Publicitarias:</strong> Google AdSense, para mostrar anuncios y, si lo aceptas, personalizarlos según tus visitas a este y otros sitios. Solo se activan si las aceptas.</li>
             </ul>
           </section>
 
           <section>
-            <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">3. Cookies utilizadas en este sitio</h2>
+            <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">3. Cookies que pueden instalarse</h2>
             <p class="mt-3 leading-relaxed">
-              Este sitio web <strong class="text-white">no instala cookies propias</strong> de análisis, publicidad ni preferencias. Únicamente pueden generarse cookies de sesión estrictamente necesarias para la operativa básica:
+              Esta es la relación de cookies que pueden instalarse según lo que aceptes:
             </p>
             <div class="mt-4 overflow-x-auto">
               <table class="w-full text-sm border-collapse">
+                <caption class="sr-only">Cookies que pueden instalarse en kairas.es</caption>
                 <thead>
                   <tr class="border-b border-white/10 text-white text-[11px] uppercase tracking-wider">
-                    <th class="text-left py-2 pr-6 font-bold">Nombre</th>
-                    <th class="text-left py-2 pr-6 font-bold">Proveedor</th>
-                    <th class="text-left py-2 pr-6 font-bold">Finalidad</th>
-                    <th class="text-left py-2 font-bold">Duración</th>
+                    <th scope="col" class="text-left py-2 pr-6 font-bold">Nombre</th>
+                    <th scope="col" class="text-left py-2 pr-6 font-bold">Proveedor</th>
+                    <th scope="col" class="text-left py-2 pr-6 font-bold">Tipo</th>
+                    <th scope="col" class="text-left py-2 pr-6 font-bold">Finalidad</th>
+                    <th scope="col" class="text-left py-2 font-bold">Duración</th>
                   </tr>
                 </thead>
                 <tbody class="text-slate-400">
                   <tr class="border-b border-white/5">
-                    <td class="py-2.5 pr-6 font-mono text-xs">Sesión de navegador</td>
-                    <td class="py-2.5 pr-6">Propio</td>
-                    <td class="py-2.5 pr-6">Técnica — operativa básica del sitio</td>
-                    <td class="py-2.5">Sesión</td>
+                    <td class="py-2.5 pr-6 font-mono text-xs">FCCDCF</td>
+                    <td class="py-2.5 pr-6">Google (plataforma de consentimiento, en kairas.es)</td>
+                    <td class="py-2.5 pr-6">Técnica</td>
+                    <td class="py-2.5 pr-6">Guarda tu decisión de consentimiento (incluida la cadena de consentimiento del marco TCF de IAB) para no volver a preguntarte en cada página.</td>
+                    <td class="py-2.5">13 meses</td>
+                  </tr>
+                  <tr class="border-b border-white/5">
+                    <td class="py-2.5 pr-6 font-mono text-xs">FCNEC</td>
+                    <td class="py-2.5 pr-6">Google (plataforma de consentimiento, en kairas.es)</td>
+                    <td class="py-2.5 pr-6">Analítica</td>
+                    <td class="py-2.5 pr-6">Cookie de la plataforma de consentimiento de Google, que Google clasifica como analítica.</td>
+                    <td class="py-2.5">365 días</td>
+                  </tr>
+                  <tr class="border-b border-white/5">
+                    <td class="py-2.5 pr-6 font-mono text-xs">_ga</td>
+                    <td class="py-2.5 pr-6">Google Analytics</td>
+                    <td class="py-2.5 pr-6">Analítica</td>
+                    <td class="py-2.5 pr-6">Distingue visitas de forma estadística para medir el uso del sitio.</td>
+                    <td class="py-2.5">2 años</td>
+                  </tr>
+                  <tr class="border-b border-white/5">
+                    <td class="py-2.5 pr-6 font-mono text-xs">_ga_S5G1D3QBR5</td>
+                    <td class="py-2.5 pr-6">Google Analytics</td>
+                    <td class="py-2.5 pr-6">Analítica</td>
+                    <td class="py-2.5 pr-6">Mantiene el estado de la sesión de medición.</td>
+                    <td class="py-2.5">2 años</td>
+                  </tr>
+                  <tr class="border-b border-white/5">
+                    <td class="py-2.5 pr-6 font-mono text-xs">__gads, __gpi</td>
+                    <td class="py-2.5 pr-6">Google AdSense</td>
+                    <td class="py-2.5 pr-6">Publicidad</td>
+                    <td class="py-2.5 pr-6">Miden la interacción con los anuncios y limitan cuántas veces se muestra el mismo anuncio.</td>
+                    <td class="py-2.5">13 meses</td>
+                  </tr>
+                  <tr class="border-b border-white/5">
+                    <td class="py-2.5 pr-6 font-mono text-xs">__eoi</td>
+                    <td class="py-2.5 pr-6">Google AdSense</td>
+                    <td class="py-2.5 pr-6">Seguridad</td>
+                    <td class="py-2.5 pr-6">Detección de fraude y abuso en los anuncios.</td>
+                    <td class="py-2.5">6 meses</td>
+                  </tr>
+                  <tr class="border-b border-white/5">
+                    <td class="py-2.5 pr-6 font-mono text-xs">IDE, test_cookie</td>
+                    <td class="py-2.5 pr-6">Google (doubleclick.net)</td>
+                    <td class="py-2.5 pr-6">Publicidad</td>
+                    <td class="py-2.5 pr-6">Publicidad personalizada y comprobación de que el navegador admite cookies.</td>
+                    <td class="py-2.5">Hasta 13 meses</td>
                   </tr>
                 </tbody>
               </table>
             </div>
-            <p class="mt-4 leading-relaxed">
-              Servicios de terceros accesibles desde esta web (como FormSubmit para el envío de formularios de contacto) pueden gestionar sus propias cookies bajo sus respectivas políticas de privacidad, sin que KAIRAS tenga control sobre ellas.
+            <p class="mt-3 leading-relaxed">
+              Google puede utilizar cookies adicionales o cambiar sus nombres y duraciones. La lista actualizada está en <a class="text-cyber-purple hover:text-cyber-cyan transition-colors" href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/cookies</a>. El formulario de contacto (FormSubmit) y los enlaces a WhatsApp, LinkedIn o Instagram llevan a servicios externos con sus propias políticas.
             </p>
           </section>
 
           <section>
-            <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">4. Gestión del consentimiento</h2>
+            <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">4. Cómo se gestiona el consentimiento</h2>
             <p class="mt-3 leading-relaxed">
-              Dado que este sitio únicamente utiliza cookies técnicas estrictamente necesarias, no se requiere consentimiento previo conforme al artículo 22.2 LSSI-CE. Si en el futuro se incorporasen cookies no necesarias, se solicitará consentimiento previo de forma granular, diferenciada e informada.
+              El consentimiento se gestiona con la plataforma de gestión del consentimiento de Google (Privacidad y mensajes de Google AdSense), integrada con el Marco de Transparencia y Consentimiento (TCF) de IAB Europe. Si visitas la web desde el Espacio Económico Europeo, el Reino Unido o Suiza, verás un mensaje con tres opciones: «Consentir», «No consentir» y «Gestionar opciones», donde puedes decidir por finalidades y por proveedores. No consentir es tan sencillo como consentir y no limita el acceso al contenido.
+            </p>
+            <p class="mt-3 leading-relaxed">
+              Hasta que decidas, la web funciona con Google Consent Mode en estado «denegado» para el almacenamiento publicitario y analítico, la personalización de anuncios y el envío de datos de usuario a Google. Ese mismo estado se mantiene para las visitas desde fuera de esas regiones, a las que no se muestra el mensaje.
+            </p>
+            <p class="mt-3 leading-relaxed">
+              Si rechazas las cookies publicitarias, Google puede mostrar anuncios no personalizados o limitados, que usan menos datos y no se basan en tu historial.
+            </p>
+            <p class="mt-4">
+              <button type="button" data-consent-manage class="inline-flex items-center justify-center bg-white text-black px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider hover:bg-slate-200 transition-colors">Cambiar mis preferencias de cookies</button>
+            </p>
+            <p class="mt-3 leading-relaxed text-sm text-slate-400">
+              Este botón, y el enlace «Gestionar cookies» del pie de página, vuelven a abrir el mensaje de consentimiento de Google para que cambies o retires tu decisión. Si usas un bloqueador de anuncios o de scripts, puede que el mensaje no llegue a cargarse; en ese caso puedes borrar las cookies de kairas.es desde tu navegador.
             </p>
           </section>
 
           <section>
-            <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">5. Cómo desactivar las cookies</h2>
+            <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">5. Cómo desactivar o borrar las cookies</h2>
             <p class="mt-3 leading-relaxed">
-              Puedes permitir, bloquear o eliminar cookies desde la configuración de tu navegador. Ten en cuenta que desactivar cookies técnicas puede afectar al correcto funcionamiento del sitio.
+              Además del mensaje de consentimiento, puedes bloquear o eliminar cookies desde la configuración de tu navegador. Si bloqueas las técnicas, puede que el mensaje vuelva a aparecer en cada visita.
+            </p>
+            <p class="mt-3 leading-relaxed">
+              Para la publicidad de Google puedes usar la <a class="text-cyber-purple hover:text-cyber-cyan transition-colors" href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a>, y para otros proveedores <a class="text-cyber-purple hover:text-cyber-cyan transition-colors" href="https://www.youronlinechoices.com/es/" target="_blank" rel="noopener noreferrer">youronlinechoices.com</a>. Para Google Analytics existe un <a class="text-cyber-purple hover:text-cyber-cyan transition-colors" href="https://tools.google.com/dlpage/gaoptout?hl=es" target="_blank" rel="noopener noreferrer">complemento de inhabilitación</a>.
             </p>
           </section>
 
           <section>
             <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">6. Información relacionada</h2>
             <p class="mt-3 leading-relaxed">
-              Puedes ampliar información en la
-              <a class="text-cyber-purple hover:text-cyber-cyan transition-colors" href="/privacidad/"> Política de Privacidad</a>
-              y en el
-              <a class="text-cyber-purple hover:text-cyber-cyan transition-colors" href="/aviso-legal/"> Aviso Legal</a>.
+              El tratamiento de datos asociado a estas cookies, sus bases jurídicas y tus derechos se explican en la <a class="text-cyber-purple hover:text-cyber-cyan transition-colors" href="/privacidad/">Política de Privacidad</a>. Consulta también el <a class="text-cyber-purple hover:text-cyber-cyan transition-colors" href="/aviso-legal/">Aviso Legal</a>.
             </p>
           </section>
 
           <section>
             <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">7. Contacto y actualizaciones</h2>
             <p class="mt-3 leading-relaxed">
-              Si tienes dudas sobre esta política puedes escribir a
-              <a class="text-cyber-purple hover:text-cyber-cyan transition-colors" href="mailto:carlota.kairas@gmail.com"> carlota.kairas@gmail.com</a>.
-              Esta política puede actualizarse por cambios legales o técnicos.
+              Si tienes dudas sobre esta política puedes escribir a <a class="text-cyber-purple hover:text-cyber-cyan transition-colors" href="mailto:carlota.kairas@gmail.com">carlota.kairas@gmail.com</a>. La política se actualiza cuando cambian los servicios utilizados o la normativa.
             </p>
           </section>
         </div>
 
         <footer class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-sm text-slate-400">
-          <p>Última actualización: 27 de abril de 2026</p>
+          <p>Última actualización: 22 de noviembre de 2026</p>
           <a href="/#contacto" class="inline-flex items-center justify-center bg-white text-black px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider hover:bg-slate-200 transition-colors">
             Contactar
           </a>

@@ -14,7 +14,7 @@ const AUTHOR_TOPICS = [
   { topic: 'Clínicas', title: 'Reducir ausencias con recordatorios automáticos', href: '/blog/reducir-ausencias-clinicas-recordatorios-automaticos/' },
   { topic: 'Herramientas', title: 'n8n vs Make para pymes', href: '/blog/n8n-vs-make-automatizacion-ia-pymes/' },
   { topic: 'Coste y retorno', title: 'Cuánto cuesta automatizar procesos en una pyme', href: '/blog/cuanto-cuesta-automatizar-procesos-pyme/' },
-  { topic: 'Galicia', title: 'Automatización para empresas en Vigo', href: '/blog/automatizacion-empresas-vigo-pymes-servicios/' },
+  { topic: 'Galicia', title: 'Automatización e IA para empresas en Galicia', href: '/automatizacion-empresas-galicia/' },
 ];
 
 const SobreCarlota: React.FC = () => {

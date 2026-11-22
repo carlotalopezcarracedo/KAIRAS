@@ -36,7 +36,7 @@ const BlogPostPresupuestosSeguimiento: React.FC = () => {
       <ul className="space-y-2 pl-4 border-l border-cyber-purple/30">
         <li>Faltan datos para calcular bien y hay que volver a preguntar.</li>
         <li>El presupuesto se prepara desde cero aunque el servicio sea parecido.</li>
-        <li>No queda registrado que se envio ni cuando toca revisar respuesta.</li>
+        <li>No queda registrado qué se envió ni cuándo toca revisar respuesta.</li>
         <li>El seguimiento depende de que alguien se acuerde.</li>
       </ul>
 
@@ -78,17 +78,17 @@ const BlogPostPresupuestosSeguimiento: React.FC = () => {
       </p>
 
       <h2 className="text-xl sm:text-2xl font-black uppercase tracking-normal text-white pt-4">
-        La cadencia de seguimiento importa más que el envio
+        La cadencia de seguimiento importa más que el envío
       </h2>
 
       <p>
         Enviar rápido ayuda, pero no cierra por si solo.
-        Después del envio hay que acompañar la decisión sin perseguir al cliente.
+        Después del envío hay que acompañar la decisión sin perseguir al cliente.
         Una secuencia sencilla suele funcionar mejor que intentos improvisados.
       </p>
 
       <ul className="space-y-2 pl-4 border-l border-cyber-purple/30">
-        <li>Confirmación de envio el mismo día, con resumen claro de la propuesta.</li>
+        <li>Confirmación de envío el mismo día, con resumen claro de la propuesta.</li>
         <li>Primer seguimiento a los 2 o 3 días si no hay respuesta.</li>
         <li>Segundo seguimiento con aclaración de dudas o ejemplo aplicado.</li>
         <li>Cierre suave si no responde, dejando la puerta abierta.</li>
@@ -111,7 +111,7 @@ const BlogPostPresupuestosSeguimiento: React.FC = () => {
       </p>
 
       <ul className="space-y-2 pl-4 border-l border-cyber-purple/30">
-        <li>Tiempo medio desde solicitud hasta envio de presupuesto.</li>
+        <li>Tiempo medio desde solicitud hasta el envío del presupuesto.</li>
         <li>Porcentaje de presupuestos enviados con seguimiento asignado.</li>
         <li>Tasa de respuesta tras primer y segundo seguimiento.</li>
         <li>Valor de propuestas abiertas por etapa.</li>

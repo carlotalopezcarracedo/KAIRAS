@@ -55,7 +55,7 @@ const BlogPostProcesoPrimero: React.FC = () => {
 
               <p>
                 Casi todo se puede automatizar de una forma u otra.
-                La pregunta útil es otra: que proceso, si mejora, libera más carga y mejora continuidad comercial en menos tiempo.
+                La pregunta útil es otra: qué proceso, si mejora, libera más carga y mejora continuidad comercial en menos tiempo.
                 Esa pregunta te obliga a mirar impacto real, no solo posibilidad técnica.
               </p>
 

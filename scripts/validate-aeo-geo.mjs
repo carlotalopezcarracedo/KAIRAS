@@ -151,6 +151,34 @@ for (const filePath of walk(TARGET_ROOT)) {
     canonicalOwners.set(canonical, path.relative(ROOT, filePath));
   }
 
+  // AdSense / consentimiento: bloque común generado por scripts/sync-head-tags.mjs
+  const rel = path.relative(ROOT, filePath);
+  const charsetAt = html.search(/<meta\s+charset=/i);
+  if (charsetAt < 0 || Buffer.byteLength(html.slice(0, charsetAt), 'utf8') > 1024) {
+    errors.push(`<meta charset> missing or after the first 1024 bytes in ${rel}`);
+  }
+  const adsScripts = (html.match(/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-\d{16}/g) || []).length;
+  if (adsScripts !== 1) errors.push(`Expected exactly 1 AdSense script, found ${adsScripts} in ${rel}`);
+  if (!/<meta\s+name=["']google-adsense-account["']\s+content=["']ca-pub-\d{16}["']/i.test(html)) {
+    errors.push(`Missing google-adsense-account meta in ${rel}`);
+  }
+  // CMP: Google Privacy & messaging, cargada por la propia etiqueta de AdSense.
+  const consentAt = html.indexOf("gtag('consent', 'default'");
+  const fcQueueAt = html.indexOf('window.googlefc.callbackQueue = window.googlefc.callbackQueue || []');
+  const adsAt = html.indexOf('adsbygoogle.js');
+  if (consentAt < 0 || fcQueueAt < 0 || !(consentAt < fcQueueAt && fcQueueAt < adsAt)) {
+    errors.push(`Consent default -> googlefc queue -> AdSense order broken in ${rel}`);
+  }
+  if ((html.match(/gtag\('consent', 'default'/g) || []).length !== 1) {
+    errors.push(`Expected exactly 1 consent default command in ${rel}`);
+  }
+  if (/cookieyes|cky-banner-element|cdn-cookieyes\.com/i.test(html)) {
+    errors.push(`Leftover CookieYes reference in ${rel}`);
+  }
+  if (/fundingchoicesmessages\.google\.com/i.test(html)) {
+    errors.push(`Separate Funding Choices tag found (AdSense tag already serves the message) in ${rel}`);
+  }
+
   if (!/<meta\s+property=["']og:image:alt["']/i.test(html)) {
     errors.push(`Missing og:image:alt in ${path.relative(ROOT, filePath)}`);
   }
@@ -256,6 +284,29 @@ if (IS_DIST) {
       errors.push(`Missing or non-indexable redirect target: ${to}`);
     }
     legacyRedirectsChecked += 1;
+  }
+}
+
+// ads.txt: debe existir en la raíz con la línea de Google del editor real.
+{
+  const adsTxt = path.join(TARGET_ROOT, IS_DIST ? 'ads.txt' : 'public/ads.txt');
+  if (!fs.existsSync(adsTxt)) {
+    errors.push('Missing ads.txt');
+  } else {
+    const lines = fs.readFileSync(adsTxt, 'utf8').split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
+    if (!lines.some((l) => /^google\.com,\s*pub-\d{16},\s*DIRECT,\s*f08c47fec0942fa0$/.test(l))) {
+      errors.push('ads.txt has no valid google.com DIRECT line');
+    }
+    if (lines.some((l) => l.includes('pub-XXXXXXXXXXXXXXXX'))) errors.push('ads.txt contains the placeholder publisher id');
+  }
+}
+
+// El sitemap solo debe listar páginas HTML (no los .md/.txt para asistentes de IA).
+{
+  const sitemap = path.join(TARGET_ROOT, IS_DIST ? 'sitemap.xml' : 'public/sitemap.xml');
+  if (fs.existsSync(sitemap)) {
+    const nonHtml = [...fs.readFileSync(sitemap, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).filter((u) => /\.(md|txt)$/.test(u));
+    if (nonHtml.length) errors.push(`Sitemap lists non-HTML resources: ${nonHtml.join(', ')}`);
   }
 }
 

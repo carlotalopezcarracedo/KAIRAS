@@ -45,8 +45,8 @@ const HOURS_PER_FTE = 1760;
 const EMPLOYER_COST_FACTOR = 1.32;
 const KAIRAS_FROM_PRICE = 890;
 
-const num = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0, useGrouping: 'always' });
-const dec = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 1, useGrouping: 'always' });
+const num = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0, useGrouping: 'always' } as unknown as Intl.NumberFormatOptions);
+const dec = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 1, useGrouping: 'always' } as unknown as Intl.NumberFormatOptions);
 const eur = (v: number) => `${num.format(Math.round(v))} €`;
 
 const FAQ = [

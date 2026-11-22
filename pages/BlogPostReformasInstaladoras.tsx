@@ -21,7 +21,7 @@ const BlogPostReformasInstaladoras: React.FC = () => {
       </p>
 
       <p>
-        La automatización para reformas e instaladoras no sustituye la visita ni el criterio tecnico.
+        La automatización para reformas e instaladoras no sustituye la visita ni el criterio técnico.
         Ayuda a que cada solicitud avance con orden: datos completos, cita programada, presupuesto enviado y siguiente paso claro.
       </p>
 
@@ -81,7 +81,7 @@ const BlogPostReformasInstaladoras: React.FC = () => {
         <li><span className="text-white font-medium">Solicitud nueva:</span> registrar origen, servicio y datos basicos.</li>
         <li><span className="text-white font-medium">Cualificación:</span> confirmar si encaja, si falta información y si requiere visita.</li>
         <li><span className="text-white font-medium">Agenda:</span> proponer o confirmar visita técnica.</li>
-        <li><span className="text-white font-medium">Presupuesto:</span> crear tarea y fecha limite de envio.</li>
+        <li><span className="text-white font-medium">Presupuesto:</span> crear tarea y fecha límite de envío.</li>
         <li><span className="text-white font-medium">Seguimiento:</span> recordar al responsable cuando toca revisar respuesta.</li>
       </ul>
 

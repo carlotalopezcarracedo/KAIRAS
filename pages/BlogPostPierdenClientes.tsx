@@ -55,7 +55,7 @@ const BlogPostPierdenClientes: React.FC = () => {
               <p>
                 Muchas empresas enfocan todo en traer más trafico, más anuncios o más visitas a la web.
                 Pero si el seguimiento es irregular, más volumen solo significa más oportunidades perdidas.
-                Antes de meter más presupuesto en captación, merece la pena revisar que pasa desde que alguien levanta la mano hasta que firma.
+                Antes de meter más presupuesto en captación, merece la pena revisar qué pasa desde que alguien levanta la mano hasta que firma.
               </p>
 
               <p>
@@ -93,7 +93,7 @@ const BlogPostPierdenClientes: React.FC = () => {
               <p>
                 Enviar propuesta no es cerrar venta.
                 Sin una secuencia corta y clara de seguimiento posterior, muchos presupuestos se quedan en tierra de nadie.
-                El cliente no siempre responde al primer envio, y eso no significa "no le interesa".
+                El cliente no siempre responde al primer envío, y eso no significa "no le interesa".
                 A menudo significa que nadie guio la decisión.
               </p>
 

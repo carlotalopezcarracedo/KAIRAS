@@ -49,7 +49,6 @@ const PRIORITY_MAP = {
   '/blog/ia-para-pymes-cuando-tiene-sentido/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/conectar-whatsapp-crm-sin-crear-mas-trabajo/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/automatizar-presupuestos-seguimiento-pymes/': { changefreq: 'monthly', priority: '0.6' },
-  '/blog/automatizacion-empresas-galicia-procesos-retorno/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/seguimiento-pacientes-clinicas-antes-despues-cita/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/automatizacion-academias-matriculas-seguimiento/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/automatizacion-inmobiliarias-leads-portales-whatsapp/': { changefreq: 'monthly', priority: '0.6' },
@@ -59,7 +58,6 @@ const PRIORITY_MAP = {
   '/blog/mensajes-automaticos-clientes-cuando-ayudan-molestan/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/automatizacion-gimnasios-renovaciones-seguimiento-socios/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/automatizacion-reformas-instaladoras-presupuestos-visitas/': { changefreq: 'monthly', priority: '0.6' },
-  '/blog/automatizacion-procesos-pontevedra-pymes-servicios/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/cuanto-cuesta-automatizar-procesos-pyme/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/integrar-calendario-email-crm-pymes/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/automatizacion-clinicas-esteticas-primera-consulta-seguimiento/': { changefreq: 'monthly', priority: '0.6' },
@@ -67,7 +65,6 @@ const PRIORITY_MAP = {
   '/blog/onboarding-clientes-pymes-servicios-automatizado/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/automatizar-cobros-recordatorios-pago-pymes/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/preparar-datos-empresa-automatizar-ia/': { changefreq: 'monthly', priority: '0.6' },
-  '/blog/automatizacion-empresas-vigo-pymes-servicios/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/agencia-automatizacion-ia-como-elegir/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/herramientas-automatizacion-ia-pymes/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/gestion-documental-ia-automatizacion-pymes/': { changefreq: 'monthly', priority: '0.6' },
@@ -85,6 +82,7 @@ const PRIORITY_MAP = {
   '/blog/lead-scoring-ia-pymes/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/seguridad-datos-automatizacion-ia-pymes/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/mantenimiento-automatizaciones-ia-pymes/': { changefreq: 'monthly', priority: '0.6' },
+  '/blog/medir-resultados-automatizacion-pymes/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/automatizacion-google-workspace-ia-pymes/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/automatizacion-redes-sociales-ia-pymes/': { changefreq: 'monthly', priority: '0.6' },
   '/blog/excel-ia-automatizacion-tareas-pymes/': { changefreq: 'monthly', priority: '0.6' },
@@ -94,18 +92,11 @@ const PRIORITY_MAP = {
   '/cookies/': { changefreq: 'yearly', priority: '0.1' }
 };
 
-const STATIC_INDEXABLE_FILES = [
-  { pathname: '/llms.txt', sourcePath: 'public/llms.txt', changefreq: 'monthly', priority: '0.4' },
-  { pathname: '/answers.md', sourcePath: 'public/answers.md', changefreq: 'monthly', priority: '0.4' },
-  { pathname: '/respuestas.md', sourcePath: 'public/respuestas.md', changefreq: 'monthly', priority: '0.5' },
-  { pathname: '/llms-full.txt', sourcePath: 'public/llms-full.txt', changefreq: 'monthly', priority: '0.4' },
-  { pathname: '/pricing.md', sourcePath: 'public/pricing.md', changefreq: 'monthly', priority: '0.4' },
-  { pathname: '/okf/index.md', sourcePath: 'public/okf/index.md', changefreq: 'monthly', priority: '0.4' },
-  { pathname: '/okf/company.md', sourcePath: 'public/okf/company.md', changefreq: 'monthly', priority: '0.4' },
-  { pathname: '/okf/services.md', sourcePath: 'public/okf/services.md', changefreq: 'monthly', priority: '0.4' },
-  { pathname: '/okf/blog-clusters.md', sourcePath: 'public/okf/blog-clusters.md', changefreq: 'monthly', priority: '0.4' },
-  { pathname: '/okf/faq.md', sourcePath: 'public/okf/faq.md', changefreq: 'monthly', priority: '0.4' }
-];
+// Los archivos .md/.txt para asistentes de IA (llms.txt, answers.md, okf/...) siguen
+// publicados y enlazados desde el <head>, pero NO van al sitemap: son copias en texto
+// plano del contenido HTML y Google los trataría como páginas duplicadas de poco valor.
+// Además se sirven con X-Robots-Tag: noindex (vercel.json).
+const STATIC_INDEXABLE_FILES = [];
 
 const REQUIRED_CANONICAL_PATHS = Object.keys(PRIORITY_MAP);
 const REQUIRED_STATIC_PATHS = STATIC_INDEXABLE_FILES.map((file) => file.pathname);

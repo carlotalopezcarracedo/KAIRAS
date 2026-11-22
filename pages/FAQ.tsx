@@ -41,7 +41,7 @@ const FAQ_GROUPS: FAQGroup[] = [
       {
         question: '¿Necesito saber de IA o automatización para trabajar con KAIRAS?',
         answer:
-          'No. La parte técnica se traduce a decisiones operativas claras: que problema hay, que flujo conviene ordenar, que datos hacen falta, que se puede automatizar y donde debe intervenir una persona.',
+          'No. La parte técnica se traduce a decisiones operativas claras: qué problema hay, qué flujo conviene ordenar, qué datos hacen falta, qué se puede automatizar y dónde debe intervenir una persona.',
       },
     ],
   },
@@ -58,7 +58,7 @@ const FAQ_GROUPS: FAQGroup[] = [
       {
         question: '¿Qué se revisa en el diagnóstico?',
         answer:
-          'Revisamos como entran los leads, como se atienden WhatsApp, email o formularios, que tareas se repiten, donde se pierde seguimiento, que datos están dispersos y que herramientas ya usa el equipo. El objetivo es decidir el siguiente paso con criterio.',
+          'Revisamos cómo entran los leads, cómo se atienden WhatsApp, email o formularios, qué tareas se repiten, dónde se pierde seguimiento, qué datos están dispersos y qué herramientas ya usa el equipo. El objetivo es decidir el siguiente paso con criterio.',
       },
       {
         question: '¿Hay que cambiar todas las herramientas actuales?',
@@ -112,7 +112,7 @@ const FAQ_GROUPS: FAQGroup[] = [
       {
         question: '¿En qué casos tiene sentido aplicar IA en una pyme?',
         answer:
-          'Tiene sentido cuando hay información repetida, preguntas frecuentes, documentos que revisar, leads que clasificar, reuniones que resumir o datos internos que cruzar. Si el proceso no esta claro, primero se ordena el proceso.',
+          'Tiene sentido cuando hay información repetida, preguntas frecuentes, documentos que revisar, leads que clasificar, reuniones que resumir o datos internos que cruzar. Si el proceso no está claro, primero se ordena el proceso.',
       },
       {
         question: '¿Cómo se evitan respuestas poco fiables?',
@@ -129,7 +129,7 @@ const FAQ_GROUPS: FAQGroup[] = [
   {
     eyebrow: 'Trabajo',
     title: 'Proceso, alcance y contacto',
-    intro: 'Como se organiza el trabajo con KAIRAS y que puedes esperar después de contactar.',
+    intro: 'Cómo se organiza el trabajo con KAIRAS y qué puedes esperar después de contactar.',
     items: [
       {
         question: '¿Cómo es el proceso de implementación?',

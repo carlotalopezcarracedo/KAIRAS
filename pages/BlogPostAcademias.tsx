@@ -125,7 +125,7 @@ const BlogPostAcademias: React.FC = () => {
       <p>
         Si estos indicadores mejoran, la automatización esta ayudando.
         Si solo se envían más mensajes pero el equipo sigue sin control, falta proceso.
-        Antes de tocar herramientas, conviene decidir <a href="/blog/como-saber-que-proceso-automatizar-primero/" className="text-cyber-purple underline decoration-cyber-purple/50">que proceso automatizar primero</a>.
+        Antes de tocar herramientas, conviene decidir <a href="/blog/como-saber-que-proceso-automatizar-primero/" className="text-cyber-purple underline decoration-cyber-purple/50">qué proceso automatizar primero</a>.
       </p>
     </BlogPostLayout>
   );

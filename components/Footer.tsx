@@ -105,6 +105,11 @@ const Footer: React.FC = () => {
               <a className="block text-xs font-bold hover:text-cyber-purple transition-colors" href="/accesibilidad/">
                 Accesibilidad
               </a>
+              {/* Reabre el mensaje de consentimiento de Google (googlefc.showRevocationMessage).
+                  El gestor de clics está en el bloque común del <head> (scripts/sync-head-tags.mjs). */}
+              <button type="button" data-consent-manage className="block text-left text-xs font-bold hover:text-cyber-purple transition-colors">
+                Gestionar cookies
+              </button>
             </div>
           </div>
         </div>

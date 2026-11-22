@@ -46,7 +46,7 @@ El peor fallo es el silencioso: el flujo no da error, simplemente deja de hacer 
 
 ### Cada mes (1 hora)
 
-- Revisar métricas: volumen, porcentaje resuelto sin intervención, errores, tiempo de respuesta.
+- Revisar métricas: volumen, porcentaje resuelto sin intervención, errores, tiempo de respuesta. Compáralas con la línea base que tenías antes de automatizar ([cómo medir si una automatización funciona](/blog/medir-resultados-automatizacion-pymes/)).
 - Comprobar el consumo de los planes (operaciones, tareas, créditos de IA) frente al límite.
 - Actualizar las respuestas aprobadas si han cambiado precios, horarios o servicios.
 

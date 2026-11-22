@@ -2,7 +2,7 @@
 
 > Complete reference about KAIRAS, automation and applied AI for service SMEs in Galicia and Spain. Short version: [llms.txt](https://kairas.es/llms.txt).
 
-Generated: 2026-11-18
+Generated: 2026-11-22
 
 <!-- Source: https://kairas.es/llms.txt -->
 

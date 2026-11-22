@@ -80,7 +80,7 @@ Un piloto bien planteado responde a la pregunta «¿esto funciona en mi empresa?
 1. **Alcance mínimo**: un proceso, un canal, un tipo de caso.
 2. **Duración corta**: de dos a cuatro semanas.
 3. **Criterio de éxito escrito antes de empezar**: por ejemplo, «el tiempo de respuesta baja de 4 horas a menos de 15 minutos» o «el 80 % de las facturas se registran sin intervención».
-4. **Medición antes y durante**.
+4. **Medición antes y durante**: cómo tomar la línea base y qué indicadores mirar se explica en [cómo medir si una automatización funciona](/blog/medir-resultados-automatizacion-pymes/).
 5. **Decisión al final**: ampliar, ajustar o descartar.
 
 Si el piloto no cumple el criterio, no siempre es culpa de la herramienta: a menudo el proceso tenía excepciones que nadie había contado. Eso también es información valiosa. Los fallos más habituales están en [errores al automatizar por primera vez](/blog/errores-automatizar-empresa-primera-vez/).

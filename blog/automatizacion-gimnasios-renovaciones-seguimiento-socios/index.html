@@ -1,9 +1,67 @@
 <!DOCTYPE html>
 <html lang="es-ES" class="dark">
 <head>
-    <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/d7459ad7b674cb0d49dca804/script.js" defer></script>
-    <script>/* Google Tag Manager diferido: tras load (ocioso) o primera interacción */(function(w,d){var loaded=false;w.dataLayer=w.dataLayer||[];function loadGtm(){if(loaded)return;loaded=true;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-NN5GPLSV';d.head.appendChild(j);}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,loadGtm,{once:true,passive:true});});w.addEventListener('load',function(){(w.requestIdleCallback||function(cb){setTimeout(cb,1500);})(loadGtm,{timeout:3000});});})(window,document);</script>
+    <!-- kairas:head-tags:start (generado por scripts/sync-head-tags.mjs; no editar a mano) -->
     <meta charset="utf-8" />
+    <script>
+    // Consent Mode v2: todo denegado por defecto. La CMP de Google (Privacidad y mensajes de
+    // AdSense) envía la actualización cuando la persona decide en su mensaje.
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    // API de Google Privacy & messaging: cola de llamadas segura antes de que cargue la CMP.
+    window.googlefc = window.googlefc || {};
+    window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+    // Botones «Gestionar cookies»: reabren el mensaje de consentimiento de Google
+    // (googlefc.showRevocationMessage). Si la CMP no llega a cargar, se explica qué hacer.
+    (function(w,d){
+      var MSG='No se ha podido abrir el panel de privacidad. Si usas un bloqueador de anuncios o de scripts, desactívalo para kairas.es y vuelve a intentarlo, o borra las cookies de este sitio desde tu navegador.';
+      function notice(btn,text){
+        var id=btn.getAttribute('aria-describedby'),el=id&&d.getElementById(id);
+        if(!el){
+          el=d.createElement('p');el.id='consent-status-'+Math.random().toString(36).slice(2,8);
+          el.setAttribute('role','status');
+          el.style.cssText='margin:.5rem 0 0;font-size:.75rem;line-height:1.5;color:#C7B2FF;max-width:22rem';
+          btn.insertAdjacentElement('afterend',el);btn.setAttribute('aria-describedby',el.id);
+        }
+        el.textContent=text;
+      }
+      d.addEventListener('click',function(e){
+        var btn=e.target&&e.target.closest?e.target.closest('[data-consent-manage]'):null;
+        if(!btn)return;
+        e.preventDefault();
+        var done=false;btn.setAttribute('aria-busy','true');
+        var timer=setTimeout(function(){if(done)return;done=true;btn.removeAttribute('aria-busy');notice(btn,MSG);},5000);
+        w.googlefc.callbackQueue.push(function(){
+          if(done)return;done=true;clearTimeout(timer);btn.removeAttribute('aria-busy');
+          try{w.googlefc.showRevocationMessage();}catch(err){notice(btn,MSG);}
+        });
+      });
+    })(window,document);
+    </script>
+    <meta name="google-adsense-account" content="ca-pub-6463295591692105" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6463295591692105" crossorigin="anonymous"></script>
+    <script>
+    // Google Tag Manager diferido: tras load (en tiempo ocioso) o en la primera interacción.
+    (function(w,d){
+      var loaded=false;w.dataLayer=w.dataLayer||[];
+      function loadGtm(){
+        if(loaded)return;loaded=true;
+        w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+        var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-NN5GPLSV';d.head.appendChild(j);
+      }
+      ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,loadGtm,{once:true,passive:true});});
+      w.addEventListener('load',function(){(w.requestIdleCallback||function(cb){setTimeout(cb,1500);})(loadGtm,{timeout:3000});});
+    })(window,document);
+    </script>
+    <!-- kairas:head-tags:end -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Automatización para gimnasios: altas y socios | KAIRAS</title>
     <meta name="robots" content="index, follow" />

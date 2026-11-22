@@ -63,7 +63,7 @@ const BlogPostIAPymesSentido: React.FC = () => {
       <p>No conviene empezar por IA cuando:</p>
 
       <ul className="space-y-2 pl-4 border-l border-cyber-purple/30">
-        <li>No sabes que proceso quieres mejorar ni como se mide hoy.</li>
+        <li>No sabes qué proceso quieres mejorar ni cómo se mide hoy.</li>
         <li>La información del negocio esta dispersa en móviles, hojas sueltas o memoria del equipo.</li>
         <li>Cada persona responde de una forma distinta y no existe criterio común.</li>
         <li>El volumen es tan bajo que una automatización no liberaria tiempo real.</li>
@@ -72,7 +72,7 @@ const BlogPostIAPymesSentido: React.FC = () => {
 
       <p>
         En esos casos, el camino correcto suele ser ordenar primero la base.
-        La guía sobre <a href="/blog/como-saber-que-proceso-automatizar-primero/" className="text-cyber-purple underline decoration-cyber-purple/50">que proceso automatizar primero</a>
+        La guía sobre <a href="/blog/como-saber-que-proceso-automatizar-primero/" className="text-cyber-purple underline decoration-cyber-purple/50">qué proceso automatizar primero</a>
         ayuda a decidir si la IA entra ahora o en una segunda fase.
       </p>
 
@@ -86,7 +86,7 @@ const BlogPostIAPymesSentido: React.FC = () => {
       <p>
         "Usar IA" no es un objetivo.
         Reducir el tiempo de primera respuesta, clasificar solicitudes o preparar seguimientos si lo son.
-        Cuanto más concreta sea la tarea, más fácil sera saber si la solución funciona.
+        Cuanto más concreta sea la tarea, más fácil será saber si la solución funciona.
       </p>
 
       <h3 className="text-base font-black uppercase tracking-wider text-white/80 pt-2">
