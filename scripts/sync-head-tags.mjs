@@ -141,6 +141,10 @@ export function applyHeadBlock(html) {
     .replace(/[ \t]*<!-- Google Tag Manager \(diferido[\s\S]*?-->\s*/gi, '')
     .replace(/[ \t]*<!-- Terceros diferidos[\s\S]*?-->\s*/gi, '')
     .replace(/[ \t]*<!-- End Google Tag Manager -->\s*/gi, '')
+    // GTM <noscript>: sin JavaScript no se puede pedir consentimiento, así que no se carga GTM.
+    .replace(/[ \t]*<!-- Google Tag Manager \(noscript\) -->[ \t]*\r?\n?/gi, '')
+    .replace(/[ \t]*<noscript>\s*<iframe[^>]*googletagmanager\.com\/ns\.html[\s\S]*?<\/noscript>[ \t]*\r?\n?/gi, '')
+    .replace(/[ \t]*<!-- End Google Tag Manager \(noscript\) -->[ \t]*\r?\n?/gi, '')
     .replace(/[ \t]*<script>(?:(?!<\/script>)[\s\S])*?(?:GTM-NN5GPLSV|gtag\('consent'|adsbygoogle)(?:(?!<\/script>)[\s\S])*?<\/script>\s*/gi, '');
   // Quitar BOM para que <meta charset> sea realmente lo primero.
   out = out.replace(/^﻿/, '');

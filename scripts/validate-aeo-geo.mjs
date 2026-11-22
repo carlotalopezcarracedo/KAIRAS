@@ -175,6 +175,9 @@ for (const filePath of walk(TARGET_ROOT)) {
   if (/cookieyes|cky-banner-element|cdn-cookieyes\.com/i.test(html)) {
     errors.push(`Leftover CookieYes reference in ${rel}`);
   }
+  if (/googletagmanager\.com\/ns\.html/i.test(html)) {
+    errors.push(`GTM <noscript> iframe loads Google Tag Manager without consent in ${rel}`);
+  }
   if (/fundingchoicesmessages\.google\.com/i.test(html)) {
     errors.push(`Separate Funding Choices tag found (AdSense tag already serves the message) in ${rel}`);
   }
