@@ -10,6 +10,15 @@
 
 ---
 
+## Despliegue de la revisión final (22/11/2026)
+
+- **Commits:** `0d9fbfc` (correcciones editoriales, Analytics en Consent Mode básico) y `28fc8e6` (eliminado el `<noscript>` de GTM, que cargaba `googletagmanager.com` sin consentimiento cuando no hay JavaScript; el validador falla el build si reaparece). Producción = `28fc8e6`. Punto de rollback: `e5d34ad`.
+- **Build [BUILD]:** typecheck OK; build 0 errores, 3.566 enlaces internos comprobados; `heads:check` 0 desincronizadas.
+- **Preview [PREVIEW]** (rama `adsense-readiness`, acceso por enlace autorizado): 76 URLs del sitemap con 200, 1 etiqueta AdSense, 1 consent default y sin CookieYes; redirecciones 308 correctas; páginas modificadas comprobadas. Sin consentimiento: 0 peticiones a GTM/GA y 0 cookies de Analytics. Con la señal de consentimiento simulada (`consent update` con `analytics_storage: granted`, la que envía la CMP): GTM cargado, GA4 envía con `gcs=G101` y crea `_ga` y `_ga_S5G1D3QBR5`. El formulario de contacto valida sin enviar, la calculadora recalcula y el botón «Gestionar cookies» responde. En el dominio de Preview la CMP no carga, como se esperaba.
+- **Producción [PROD]:** las mismas comprobaciones HTTP pasan. Visita limpia: 0 GTM, 0 envíos a GA, solo la cookie `FCCDCF`. Formulario y botón «Gestionar cookies» funcionan; el botón muestra el aviso porque el mensaje sigue oculto. Sin errores de consola del sitio.
+- **CMP [PROD]:** `cmpId 300`, `cmpStatus loaded`, `displayStatus hidden`, `gdprApplies true`, `getConsentStatus() = 0` (sin decisión). `CONSENT_MODE_DATA_READY` no se dispara y `googlefc.getGoogleConsentModeValues` no existe mientras no haya decisión. **No se ha podido verificar en producción la carga de Analytics con un consentimiento real**, porque el mensaje no se muestra. El cargador tiene dos vías: la API de Google y la actualización de Consent Mode en `dataLayer`, esta última probada en Preview. Hay que repetir la prueba cuando el mensaje se muestre.
+- **Observación previa, no regresión:** `/blog/automatizacion-empresas-vigo-pymes-servicios` (sin barra final) llega a su destino en 2 saltos 308 (primero se añade la barra). Este despliegue no cambia `vercel.json`.
+
 ## Revisión final antes de solicitar la aprobación (22/11/2026)
 
 Base: producción `e5d34ad` más los cambios locales de esta revisión (**sin commit ni despliegue**). La matriz de las 56 publicaciones está en [BLOG_EDITORIAL_AUDIT.md](BLOG_EDITORIAL_AUDIT.md).
