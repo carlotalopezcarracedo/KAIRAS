@@ -262,7 +262,7 @@ const Galicia: React.FC = () => {
               Cuéntame qué tarea se repite cada semana en tu negocio y te diré si merece la pena automatizarla, por dónde empezaría y qué habría que medir.
             </p>
             <a href="/contacto/" className="inline-flex items-center justify-center gap-3 bg-white text-black px-12 py-6 rounded-xl font-black text-sm tracking-widest uppercase hover:shadow-[0_0_40px_rgba(255,255,255,0.3)] hover:scale-105 transition-all">
-              Solicitar diagnóstico gratuito
+              Solicitar chequeo gratuito
               <ArrowRight className="w-5 h-5" />
             </a>
           </div>

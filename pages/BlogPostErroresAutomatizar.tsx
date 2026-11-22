@@ -8,7 +8,7 @@ const BlogPostErroresAutomatizar: React.FC = () => {
       title="Errores al automatizar una empresa por primera vez"
       dateLabel="26 mayo 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="Quieres automatizar sin empezar por el sitio equivocado?"
+      ctaEyebrow="¿Quieres automatizar sin empezar por el sitio equivocado?"
       ctaLabel="Analizar mi primer flujo"
       relatedResources={[
         { href: '/blog/como-saber-que-proceso-automatizar-primero/', label: 'Primer proceso' },

@@ -8,7 +8,7 @@ const BlogPostCalendarioEmailCRM: React.FC = () => {
       title="Integrar calendario, email y CRM: el sistema mínimo para no perder seguimiento"
       dateLabel="4 junio 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="Tu equipo copia datos entre correo, agenda y CRM?"
+      ctaEyebrow="¿Tu equipo copia datos entre correo, agenda y CRM?"
       ctaLabel="Conectar mi seguimiento"
       relatedResources={[
         { href: '/crm-pymes-seguimiento-clientes/', label: 'CRM para pymes' },
@@ -22,7 +22,7 @@ const BlogPostCalendarioEmailCRM: React.FC = () => {
 
       <p>
         Integrar calendario, email y CRM no es un proyecto enorme si se empieza bien.
-        El objetivo es simple: que cada contacto importante tenga contexto, responsable y proxima acción sin copiar datos a mano.
+        El objetivo es simple: que cada contacto importante tenga contexto, responsable y próxima acción sin copiar datos a mano.
       </p>
 
       <h2 className="text-xl sm:text-2xl font-black uppercase tracking-normal text-white pt-4">

@@ -8,7 +8,7 @@ const BlogPostSeguimientoPacientesClinicas: React.FC = () => {
       title="Seguimiento de pacientes en clínicas: antes y después de la cita"
       dateLabel="19 mayo 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="Tu clínica hace seguimiento de pacientes de forma manual?"
+      ctaEyebrow="¿Tu clínica hace seguimiento de pacientes de forma manual?"
       ctaLabel="Revisar seguimiento de pacientes"
       relatedResources={[
         { href: '/automatizacion-clinicas/', label: 'Automatización para clínicas' },
@@ -79,7 +79,7 @@ const BlogPostSeguimientoPacientesClinicas: React.FC = () => {
 
       <ul className="space-y-2 pl-4 border-l border-cyber-purple/30">
         <li>Mensaje con indicaciones generales aprobadas por la clínica.</li>
-        <li>Recordatorio de revisión o proxima sesión.</li>
+        <li>Recordatorio de revisión o próxima sesión.</li>
         <li>Aviso interno si el paciente no confirma una cita recomendada.</li>
         <li>Solicitud de documentación pendiente.</li>
         <li>Encuesta breve cuando tenga sentido para el servicio.</li>

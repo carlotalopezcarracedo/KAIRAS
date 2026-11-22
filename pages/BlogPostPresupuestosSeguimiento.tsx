@@ -8,7 +8,7 @@ const BlogPostPresupuestosSeguimiento: React.FC = () => {
       title="Automatizar presupuestos y seguimiento: donde muchas pymes pierden margen"
       dateLabel="19 mayo 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="Tus presupuestos salen tarde o quedan sin seguimiento?"
+      ctaEyebrow="¿Tus presupuestos salen tarde o quedan sin seguimiento?"
       ctaLabel="Revisar mi proceso comercial"
       relatedResources={[
         { href: '/blog/seguimiento-leads-pymes-cuando-insistir/', label: 'Seguimiento de leads' },

@@ -8,7 +8,7 @@ const BlogPostWhatsAppCRM: React.FC = () => {
       title="Cómo conectar WhatsApp con tu CRM sin crear más trabajo al equipo"
       dateLabel="19 mayo 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="WhatsApp y CRM no se hablan en tu negocio?"
+      ctaEyebrow="¿WhatsApp y CRM no se hablan en tu negocio?"
       ctaLabel="Ordenar mi seguimiento"
       relatedResources={[
         { href: '/blog/dejar-de-gestionar-whatsapp-empresa-a-mano/', label: 'WhatsApp a mano' },

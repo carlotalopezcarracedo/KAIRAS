@@ -10,6 +10,113 @@
 
 ---
 
+## Revisión final antes de solicitar la aprobación (22/11/2026)
+
+Base: producción `e5d34ad` más los cambios locales de esta revisión (**sin commit ni despliegue**). La matriz de las 56 publicaciones está en [BLOG_EDITORIAL_AUDIT.md](BLOG_EDITORIAL_AUDIT.md).
+
+### Contraste con las políticas oficiales
+
+Ninguna de las páginas oficiales consultadas fija un mínimo de palabras, artículos, visitas ni antigüedad.
+
+| # | Regla oficial | URL afectada | Evidencia | Gravedad | Solución mínima | Estado |
+|---|---|---|---|---|---|---|
+| 1 | Políticas para editores › *Inventory value*: no se permiten anuncios en pantallas «without publisher-content or with low-value content» ni en las usadas para alertas o navegación | `/gracias/`, `/contacto/`, `/privacidad/`, `/cookies/`, `/aviso-legal/`, `/accesibilidad/` | La etiqueta de AdSense está en todas las páginas (la necesita la CMP). Hoy no hay bloques de anuncios. Con los anuncios automáticos activados, Google podría colocar anuncios en esas páginas | Media cuando se activen los anuncios | En AdSense › Anuncios › Anuncios automáticos, **excluir esas URLs**. No quitar la etiqueta | ACCIÓN MANUAL |
+| 2 | Spam policies › *Scaled content abuse*: «many pages are generated for the primary purpose of manipulating search rankings» | `/blog/*` | A favor: similitud máxima 0,13, autoría real, ejemplos etiquetados, guías con tablas y fuentes. En contra: 56 piezas en unos 7 meses, 30 reescritas el mismo día, 51 URLs redirigidas en la consolidación anterior y archivos para LLMs | Riesgo relevante, sin incumplimiento confirmado | No publicar en bloque. Mejorar las 7 piezas marcadas en la matriz y añadir experiencia propia verificable | PARCIAL (corregido lo verificable) |
+| 3 | Spam policies › *Doorway abuse* | Antiguas páginas locales de Vigo, Pontevedra y Galicia | Consolidadas con 301 (verificado en producción) | — | — | CORREGIDO |
+| 4 | Políticas para editores › contenido engañoso (información no veraz) | `/blog/kit-digital-…/`, `/blog/automatizaciones-que-recuperan-…/` y las CTA «diagnóstico gratuito» | Una ayuda ya cerrada se presentaba como vigente, había estadísticas sin fuente y las CTA contradecían el precio del diagnóstico | Media | Corregido en el código | CORREGIDO, PENDIENTE DE DESPLIEGUE |
+| 5 | Políticas para editores › *Privacy disclosures* | `/privacidad/`, `/cookies/` | Incluyen el apartado de publicidad de Google, terceros que leen y colocan cookies, la exclusión de anuncios personalizados y los proveedores reales | — | Revisión jurídica | CORRECTO (pendiente de revisión legal) |
+| 6 | Política de consentimiento de usuarios de la UE (y CMP certificada con TCF para servir anuncios en el EEE, Reino Unido y Suiza) | Todo el sitio | Se usa la CMP de Google (`cmpId 300`), pero el mensaje no se muestra: `displayStatus: "hidden"`. Mientras tanto no se obtiene ningún consentimiento | Alta para servir anuncios; no consta que bloquee la aprobación | Resolverlo desde el panel o con el soporte (ver «CMP» más abajo) | BLOQUEADO (externo) |
+| 7 | Normas del programa AdSense › *Site behavior*: el sitio debe ser «easy for users to navigate» y no puede haber pop-ups que interfieran | Todo el sitio | Menú, pie, categorías del blog, página 404, 3.566 enlaces internos sin roturas y sin scroll horizontal en móvil en las páginas probadas | — | — | CORRECTO |
+| 8 | Normas del programa › *Ad placement*: no colocar anuncios en páginas sin contenido o creadas para mostrar anuncios | — | No hay bloques de anuncios ni páginas creadas para ellos | — | — | CORRECTO |
+
+### CMP y Consent Mode (producción, sesión limpia, 22/11/2026)
+
+**Entorno:** se borraron las cookies de kairas.es antes de la prueba. Navegador en `Europe/Madrid`, `es-ES`. `gdprApplies: true`, es decir, Google trata la visita como del EEE. No se ha podido usar una IP distinta.
+
+| Comprobación | Resultado |
+|---|---|
+| `__tcfapi` / `googlefc` | Presentes. `cmpId 300`, `cmpStatus: "loaded"`, `apiVersion 2.3`, `gvlVersion 186` |
+| `displayStatus` | `"hidden"`: en la primera visita, con `?fc=alwaysshow&fctype=gdpr` (con la optimización ya desactivada) y al llamar a `showRevocationMessage()` |
+| Consentimiento inicial | Un único `consent default`, todo `denied` |
+| Cookies sin consentimiento | Solo `FCCDCF` (la de la CMP) |
+| Peticiones sin consentimiento (con el código desplegado) | GA4 con `gcs=G100` y `npa=1` (modo avanzado, sin cookies); 0 peticiones de anuncios |
+| Aceptar, rechazar, revocar | **No se puede probar**: el mensaje no aparece |
+| Botón «Gestionar cookies» | Llama a la API sin errores, pero Google no muestra el mensaje. **Corregido en local:** si el mensaje no se hace visible, se explica cómo retirar el consentimiento |
+
+**Causas documentadas que se han revisado** (según la [guía de problemas](https://support.google.com/adsense/answer/14660912?hl=es) y la de [creación del mensaje](https://support.google.com/adsense/answer/10960768?hl=es)):
+- Comprobadas en el sitio y correctas: la etiqueta está actualizada; la cuenta de la etiqueta coincide con la de las peticiones de la CMP (`pub-6463295591692105`); no hay otra cuenta en la página; `Referrer-Policy: strict-origin-when-cross-origin`; la página se carga en la ventana principal; no es AMP.
+- Comprobables solo en el panel: que `kairas.es` esté seleccionado en el mensaje, que el mensaje esté «Publicado» (no en borrador), que tenga la URL de la política de privacidad y que tenga español entre sus idiomas.
+- **La documentación oficial no dice que el mensaje necesite un sitio aprobado.** La hipótesis anterior de este informe queda retirada como explicación.
+- **Siguiente paso:** revisar los puntos del panel y, si todo es correcto, abrir un caso con el soporte de AdSense con estos datos: `cmpId 300`, `cmpStatus loaded`, `displayStatus hidden`, `gdprApplies true`, con `fc=alwaysshow&fctype=gdpr`.
+
+**Consent Mode básico (implementado en local, pendiente de despliegue):** GTM y GA4 solo se cargan cuando la CMP de Google indica que se ha concedido `analytics_storage`.
+- Cómo lo detecta: con `CONSENT_MODE_DATA_READY` y `getGoogleConsentModeValues()`; vuelve a comprobarlo cuando llega el evento TCF `useractioncomplete`; y, como respaldo, con un `consent update` en el `dataLayer`.
+- Con esto desaparecen las peticiones de GA4 sin consentimiento. AdSense y la CMP no cambian.
+- Probado en local:
+  - Sin consentimiento: 0 cargas de GTM y 0 peticiones de analítica.
+  - Con valor «denied» de la API: 0 cargas.
+  - Con «granted» por la API o por el `dataLayer`: 1 carga.
+  - La etiqueta de AdSense sigue presente.
+- **Consecuencia:** mientras el mensaje no se muestre, GA4 no registra visitas.
+
+### Coherencia legal
+
+- La política de cookies ya dice que GA y GTM no se cargan sin consentimiento, lo que coincide con el comportamiento local.
+- La tabla de cookies coincide con lo observado: `FCCDCF` sin consentimiento, y GA/AdSense solo con él. `FCNEC` figura en la referencia oficial de Google, pero no se ha visto en las pruebas.
+- **Datos que debe confirmar una persona:** el domicilio completo del titular (art. 10 LSSI-CE; en el aviso legal solo aparece «Pontevedra»), el plazo de conservación de 24 meses, que FormSubmit y Gmail son los proveedores reales, y la revisión jurídica de la privacidad y las cookies. No se ha inventado ningún dato.
+
+### Indexabilidad (producción)
+
+- `robots.txt` permite todo y declara el sitemap.
+- El sitemap tiene 76 URLs HTML: todas devuelven 200, tienen canonical a sí mismas, un H1 y el contenido prerenderizado.
+- `noindex` solo está en `/gracias/` y `/404.html`.
+- Las variantes `/index.html`, los parámetros UTM y la URL sin `/` final tienen canonical o redirección a la URL limpia; las mayúsculas dan 404.
+- Las URLs consolidadas devuelven 308. Los archivos para LLMs llevan `X-Robots-Tag: noindex`.
+- **Pendiente de Search Console** (no accesible desde aquí): la indexación real, las páginas excluidas, el rendimiento por URL para decidir consolidaciones y el envío del sitemap. Que el sitio sea técnicamente indexable no significa que esté indexado.
+
+---
+
+## Despliegue a producción (22/11/2026)
+
+- **Commits publicados:** `922140f` (cambios de la auditoría y CMP de Google) y `e5d34ad` (corrección del scroll horizontal en móvil de `/privacidad/`), en `main` mediante fast-forward desde `adsense-readiness`.
+- **Preview:** `https://kairas-git-adsense-readiness-carlotakairas.vercel.app`, protegida por Vercel Authentication y validada mediante enlace compartido. Deploys de Vercel: [CGStYeEH…](https://vercel.com/carlotakairas/kairas/CGStYeEHd1fxUQs8h8MG7DwghWD8) (922140f) y [4WfeVxKh…](https://vercel.com/carlotakairas/kairas/4WfeVxKhMAxAVvNo39rZBynmJhTS) (e5d34ad).
+- **Producción:** https://kairas.es, sirviendo `e5d34ad`.
+- **Rollback disponible:** Vercel → Deployments → deploy de `0deee9e` → «Instant Rollback», o `git revert 922140f e5d34ad`.
+
+### Resultado en producción
+
+| Comprobación | Resultado |
+|---|---|
+| `ads.txt` | 200, `text/plain; charset=utf-8`, línea correcta. `www` y `http` → 308 a `https://kairas.es/ads.txt` |
+| `sitemap.xml` / `robots.txt` | 76 URLs HTML, sin `.md/.txt`, con la guía nueva y sin las consolidadas / línea `Sitemap` |
+| 76 URLs del sitemap | Todas 200, 1 H1, 1 etiqueta AdSense, 1 `consent default`, cola `googlefc` y 0 rastros de CookieYes |
+| `X-Robots-Tag` en llms/answers/okf | `noindex, follow` |
+| Redirecciones | Las 3 consolidadas → 308 a `/automatizacion-empresas-galicia/`; las antiguas siguen bien; URL inexistente → 404 |
+| CookieYes | Desaparecido: ni script ni DOM ni estilos |
+| Banners duplicados | 0 |
+| CMP de Google | **Carga** (`cmpId 300`, `cmpStatus: loaded`, `gdprApplies: true`, `__tcfapi` y `googlefc` disponibles), pero **no muestra el mensaje**: `displayStatus: "hidden"` en una primera visita limpia, con `?fc=alwaysshow&fctype=gdpr` y al llamar a `showRevocationMessage()` |
+| Sin consentimiento (primera visita, cookies borradas) | Cookies creadas: solo `FCCDCF`. Sin `_ga`, `_ga_*`, `__gads` ni `__gpi`; `localStorage` vacío; único comando `consent default` con todo denegado; GA4 envía `gcs=G100`, `npa=1`, `dma=1`; 0 peticiones de anuncios |
+| Aceptar / rechazar / gestionar opciones | **No se ha podido probar**: el mensaje no se muestra |
+| Botón «Gestionar cookies» | Llama a la API sin errores; Google no muestra el mensaje (mismo bloqueo) |
+| Rendimiento (home, escritorio, una medición) | LCP 2,48 s (antes 3,75 s), CLS 0,038 (antes 0,038), TTFB 172 ms |
+| Móvil (390 px) | Sin scroll horizontal en home, contacto, Galicia, guía nueva, cookies, privacidad, aviso legal y calculadora |
+
+### Bloqueo: Google no muestra el mensaje de consentimiento
+
+Lo descartado: no es un fallo de nuestro código (la CMP carga y acepta llamadas), ni la etiqueta (es de la cuenta correcta y está en el nivel superior), ni la `Referrer-Policy` (`strict-origin-when-cross-origin`), ni un consentimiento guardado (se probó con las cookies borradas), ni CookieYes (ya no está).
+
+La causa más probable **[SUPUESTO]** es que Google no sirve el mensaje mientras el sitio no esté aprobado en AdSense. Encaja con la documentación (el enlace de revocación «solo se añade a sitios aprobados») y con el estado «Requiere su atención». No he encontrado documentación que lo confirme explícitamente.
+
+**Consecuencias mientras dure:** nadie puede dar su consentimiento, así que Analytics solo recibe pings sin cookies (modo avanzado) y no se muestran anuncios. Es la situación segura en privacidad: no se activa nada sin consentimiento. **No he forzado ningún `granted`.**
+
+**Qué hacer:** en AdSense → Privacidad y mensajes, revisa el estado del mensaje y del sitio. Si todo aparece correcto y sigue sin mostrarse, consulta al soporte de AdSense indicando: `cmpId 300`, `cmpStatus loaded`, `displayStatus hidden`, `gdprApplies true` con `fc=alwaysshow&fctype=gdpr`. Repite las pruebas de aceptar, rechazar y gestionar cuando el mensaje aparezca.
+
+**Decisión pendiente (opcional):** GA4 funciona en Consent Mode **avanzado** (envía pings sin cookies aunque se deniegue). Si prefieres el modo **básico** (no enviar nada hasta que haya consentimiento), en GTM hay que exigir `analytics_storage` en el Google tag. Es una decisión tuya, conviene que la revise alguien de legal, y no la he cambiado.
+
+**Menor:** las URLs consolidadas sin `/` final hacen 2 saltos (Vercel añade la `/` y luego aplica la redirección). Terminan en la página correcta con 200, y las redirecciones antiguas ya se comportaban igual.
+
+---
+
 ## Actualización 22/11/2026: CookieYes sustituido por la CMP de Google
 
 Se retira CookieYes (su integración TCF es de pago) y se usa solo la CMP gratuita de Google, **Privacidad y mensajes** de AdSense. El mensaje para las normativas europeas ya está publicado en el panel para `kairas.es` (TCF de IAB, en español, con «Consentir», «No consentir» y «Gestionar opciones»). Las secciones siguientes ya reflejan este cambio; donde se mencionaba CookieYes se indica que ha quedado sustituido.

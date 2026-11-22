@@ -8,7 +8,7 @@ const BlogPostReformasInstaladoras: React.FC = () => {
       title="Automatización para reformas e instaladoras: presupuestos, visitas y seguimiento"
       dateLabel="4 junio 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="Tus presupuestos y visitas dependen demasiado del seguimiento manual?"
+      ctaEyebrow="¿Tus presupuestos y visitas dependen demasiado del seguimiento manual?"
       ctaLabel="Ordenar mis presupuestos"
       relatedResources={[
         { href: '/blog/automatizar-presupuestos-seguimiento-pymes/', label: 'Presupuestos y seguimiento' },
@@ -78,7 +78,7 @@ const BlogPostReformasInstaladoras: React.FC = () => {
       </p>
 
       <ul className="space-y-3 pl-4 border-l border-cyber-purple/30">
-        <li><span className="text-white font-medium">Solicitud nueva:</span> registrar origen, servicio y datos basicos.</li>
+        <li><span className="text-white font-medium">Solicitud nueva:</span> registrar origen, servicio y datos básicos.</li>
         <li><span className="text-white font-medium">Cualificación:</span> confirmar si encaja, si falta información y si requiere visita.</li>
         <li><span className="text-white font-medium">Agenda:</span> proponer o confirmar visita técnica.</li>
         <li><span className="text-white font-medium">Presupuesto:</span> crear tarea y fecha límite de envío.</li>
@@ -111,7 +111,7 @@ const BlogPostReformasInstaladoras: React.FC = () => {
 
       <p>
         En reformas e instalaciones, el seguimiento debe aportar contexto.
-        No basta con "te interesa?".
+        No basta con «¿te interesa?».
         Es mejor recordar el alcance, resolver una duda habitual, confirmar si falta algo o proponer una decisión concreta.
       </p>
 

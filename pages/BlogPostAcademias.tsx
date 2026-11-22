@@ -8,7 +8,7 @@ const BlogPostAcademias: React.FC = () => {
       title="Automatización para academias: matrículas, WhatsApp y seguimiento sin caos"
       dateLabel="26 mayo 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="Tu academia sigue gestionando matrículas y consultas a mano?"
+      ctaEyebrow="¿Tu academia sigue gestionando matrículas y consultas a mano?"
       ctaLabel="Revisar mi academia"
       relatedResources={[
         { href: '/automatizacion-procesos/', label: 'Automatización de procesos' },
@@ -17,7 +17,7 @@ const BlogPostAcademias: React.FC = () => {
     >
       <p className="text-lg text-slate-300 leading-relaxed">
         En una academia, el caos no suele aparecer por falta de alumnos. Aparece cuando las consultas, las matrículas, los horarios y los pagos viven en demasiados sitios a la vez.
-        Un WhatsApp por aquí, una hoja de calculo por allá, una llamada pendiente y una persona del equipo intentando recordarlo todo.
+        Un WhatsApp por aquí, una hoja de cálculo por allá, una llamada pendiente y una persona del equipo intentando recordarlo todo.
       </p>
 
       <p>

@@ -35,7 +35,7 @@ const BlogPost1: React.FC = () => {
               Las automatizaciones que más tiempo recuperan en una pyme de servicios
             </h1>
 
-            <BlogAuthorMeta>28 abril 2026 · 6 min de lectura</BlogAuthorMeta>
+            <BlogAuthorMeta>28 abril 2026 · actualizado el 22 noviembre 2026 · 4 min de lectura</BlogAuthorMeta>
 
             <div className="prose-kairas space-y-8 text-slate-300 text-base leading-relaxed font-light">
 
@@ -56,7 +56,7 @@ const BlogPost1: React.FC = () => {
               </h2>
 
               <p>
-                La atención al cliente consume tiempo desproporcionado en la mayoría de pymes de servicios. No porque los clientes sean exigentes, sino porque el 70-80% de las preguntas son siempre las mismas: horarios, precios, disponibilidad, cómo funciona el servicio, qué necesitan traer.
+                La atención al cliente consume tiempo desproporcionado en la mayoría de pymes de servicios. No porque los clientes sean exigentes, sino porque muchas preguntas se repiten una y otra vez: horarios, precios, disponibilidad, cómo funciona el servicio, qué necesitan traer.
               </p>
 
               <p>
@@ -76,7 +76,7 @@ const BlogPost1: React.FC = () => {
               </p>
 
               <p>
-                El impacto real no está solo en el tiempo de gestión. Está en la reducción de no-shows. En la mayoría de negocios que implementan recordatorios automáticos, el porcentaje de citas que no se presentan cae entre un 30 y un 50%.
+                El impacto real no está solo en el tiempo de gestión. Un recordatorio a tiempo, con opción de confirmar o cambiar la cita, da a la persona la ocasión de avisar antes de faltar y te permite ofrecer ese hueco a otra. Cuánto bajan las ausencias depende de cada negocio, así que conviene anotar la tasa de ausencias antes de empezar y compararla después: lo explicamos en <a href="/blog/medir-resultados-automatizacion-pymes/" className="text-cyber-purple underline decoration-cyber-purple/50">cómo medir si una automatización funciona</a>.
               </p>
 
               <h2 className="text-xl sm:text-2xl font-black uppercase tracking-normal text-white pt-4">
@@ -92,7 +92,7 @@ const BlogPost1: React.FC = () => {
               </p>
 
               <p>
-                Esta automatización suele recuperar entre un 15 y un 25% de los clientes que se habían dado por perdidos.
+                No todos responderán, y no hace falta: cada cliente que retoma la conversación es una venta que se habría perdido sin que nadie se diera cuenta.
               </p>
 
               <h2 className="text-xl sm:text-2xl font-black uppercase tracking-normal text-white pt-4">
@@ -100,11 +100,11 @@ const BlogPost1: React.FC = () => {
               </h2>
 
               <p>
-                Preparar un presupuesto a medida tarda tiempo. Si recibes varias solicitudes a la semana y cada una requiere recopilar información, calcular, formatear y enviar, el tiempo se acumula rápido. Y si el presupuesto no llega en menos de 24 horas, muchos clientes ya han contactado con la competencia.
+                Preparar un presupuesto a medida tarda tiempo. Si recibes varias solicitudes a la semana y cada una requiere recopilar información, calcular, formatear y enviar, el tiempo se acumula rápido. Y cuanto más tarda en llegar, más probable es que el cliente ya haya pedido otro presupuesto.
               </p>
 
               <p>
-                Cuando el proceso se automatiza —el cliente rellena un formulario, el sistema genera el documento y lo envía— el tiempo de respuesta baja a minutos. La conversión sube porque la velocidad genera confianza.
+                Cuando el proceso se automatiza —el cliente rellena un formulario, el sistema genera el documento y lo envía— el tiempo de respuesta baja a minutos. Responder antes no garantiza la venta, pero evita perderla solo por llegar tarde.
               </p>
 
               <h2 className="text-xl sm:text-2xl font-black uppercase tracking-normal text-white pt-4">
@@ -143,7 +143,7 @@ const BlogPost1: React.FC = () => {
                 href="/contacto/"
                 className="inline-flex items-center justify-center gap-3 bg-white text-black px-10 py-5 rounded-xl font-black text-sm tracking-widest uppercase hover:shadow-[0_0_40px_rgba(255,255,255,0.3)] hover:scale-105 transition-all"
               >
-                Solicitar diagnóstico gratuito
+                Solicitar chequeo gratuito
                 <ArrowRight className="w-4 h-4" />
               </a>
             </div>

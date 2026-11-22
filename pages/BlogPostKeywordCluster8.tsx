@@ -25,14 +25,14 @@ const tdClass = 'px-4 py-3 align-top border-b border-white/5 text-slate-300';
 const ARTICLES: Record<string, Article> = {
   'blog-kit-digital-automatizacion-ia': {
     tags: ['Kit Digital', 'IA', 'Procesos'],
-    title: 'Kit Digital y automatización con IA para pymes: que revisar antes de invertir',
-    dateLabel: '5 septiembre 2026',
+    title: 'Kit Digital y automatización con IA para pymes: qué revisar antes de invertir',
+    dateLabel: '5 septiembre 2026 · actualizado el 22 noviembre 2026',
     readTime: '10 min de lectura',
-    ctaEyebrow: 'Quieres convertir la ayuda en un proceso que funcione?',
+    ctaEyebrow: '¿Quieres convertir una ayuda en un proceso que funcione?',
     ctaLabel: 'Revisar mi caso',
     relatedResources: [
       { href: '/blog/cuanto-cuesta-automatizar-procesos-pyme/', label: 'Coste de automatizar' },
-      { href: '/blog/cuanto-cuesta-automatizar-procesos-pyme/', label: 'Piloto con IA' },
+      { href: '/blog/medir-resultados-automatizacion-pymes/', label: 'Medir el resultado de un piloto' },
     ],
     body: (
       <>
@@ -42,19 +42,28 @@ const ARTICLES: Record<string, Article> = {
           claros. El error es empezar por la subvención y no por el cuello de botella.
         </p>
 
+        <p className={answerClass}>
+          <strong className="text-white">Estado a 22 de noviembre de 2026:</strong> la web oficial de Acelera pyme indica que
+          {' '}<a href="https://www.acelerapyme.gob.es/kit-digital" className={linkClass}>«las convocatorias del Programa Kit Digital han finalizado»</a>.
+          {' '}No hay un plazo de solicitud abierto. Si se publica una nueva convocatoria, sus bases serán las que
+          determinen qué se puede financiar; mientras tanto, los criterios de este artículo sirven para preparar
+          cualquier proyecto de automatización, con ayuda o sin ella.
+        </p>
+
         <p>
-          Muchas empresas buscan "Kit Digital automatización IA" porque quieren aprovechar una oportunidad de
-          digitalización. Tiene sentido, pero conviene bajar la decisión a tierra: qué proceso se repite, qué datos
-          entran, que herramienta lo sostiene y donde debe intervenir una persona.
+          Es habitual ver una ayuda pública como la ocasión para digitalizarse. Tiene sentido, pero conviene bajar
+          la decisión a tierra: qué proceso se repite, qué datos entran, qué herramienta lo sostiene y dónde debe
+          intervenir una persona.
         </p>
 
         <h2 className={headingClass}>¿Qué cubre Kit Digital cuando hablamos de automatización con IA?</h2>
 
         <p className={answerClass}>
-          Kit Digital es un programa publico de ayudas para que pymes y autónomos adopten soluciones de
-          digitalización. En automatización con IA, la lectura práctica es revisar si el proyecto encaja en
+          Kit Digital es un programa público de ayudas para que pymes y autónomos adopten soluciones de
+          digitalización. En automatización con IA, la lectura práctica era revisar si el proyecto encajaba en
           categorías como gestión de procesos, gestión de clientes, business intelligence o soluciones con IA
-          asociada, siempre comprobando las condiciones vigentes en fuentes oficiales.
+          asociada. Sus convocatorias han finalizado; si se abre una nueva, habrá que comprobar sus condiciones en
+          las fuentes oficiales.
         </p>
 
         <p>
@@ -63,10 +72,10 @@ const ARTICLES: Record<string, Article> = {
           {' '}y su página de
           {' '}<a href="https://kitdigital.red.es/evaluacion-de-impacto" className={linkClass}>evaluación de impacto</a>
           {' '}recogen categorías relacionadas con gestión de procesos, clientes, analítica y capacidades de IA.
-          Aun así, la elección técnica debería salir del mapa operativo de la empresa, no solo del catalogo.
+          Aun así, la elección técnica debería salir del mapa operativo de la empresa, no solo del catálogo.
         </p>
 
-        <h2 className={headingClass}>¿La pregunta SEO también es operativa: que problema buscas resolver?</h2>
+        <h2 className={headingClass}>¿Qué problema quieres resolver?</h2>
 
         <p>
           La automatización financiada solo tiene retorno si ataca un trabajo repetido. Si una academia recibe
@@ -83,31 +92,31 @@ const ARTICLES: Record<string, Article> = {
           Así evitas comprar una solución que digitaliza una parte pero deja el seguimiento igual de manual.
         </p>
 
-        <h2 className={headingClass}>Checklist antes de usar Kit Digital para automatización IA</h2>
+        <h2 className={headingClass}>Checklist antes de financiar una automatización con IA</h2>
 
         <ul className={listClass}>
           <li>Define el proceso concreto: entrada, pasos, responsable, salida y excepciones.</li>
           <li>Comprueba si hay datos suficientes para que la IA clasifique, resuma o proponga una acción.</li>
-          <li>Decide que se automatiza y que queda con revisión humana.</li>
+          <li>Decide qué se automatiza y qué queda con revisión humana.</li>
           <li>Valora si la solución se integra con CRM, email, calendario, WhatsApp o documentos.</li>
           <li>Pregunta por mantenimiento, permisos, trazabilidad y plan de fallo.</li>
-          <li>Contrasta la categoría de ayuda con la convocatoria vigente antes de firmar.</li>
+          <li>Si se publica una nueva convocatoria, contrasta la categoría de ayuda con sus bases antes de firmar.</li>
         </ul>
 
         <p>
           Si el proyecto implica datos de clientes, documentos o mensajes sensibles, revisa antes el checklist de
           {' '}<a href="/blog/seguridad-datos-automatizacion-ia-pymes/" className={linkClass}>seguridad de datos en automatizaciones con IA</a>.
-          En proyectos financiados también hace falta pensar en el día dos: quien revisa el sistema cuando ya esta
+          En proyectos financiados también hace falta pensar en el día dos: quién revisa el sistema cuando ya está
           funcionando.
         </p>
 
-        <h2 className={headingClass}>Categorias que suelen conectar con automatización e IA</h2>
+        <h2 className={headingClass}>Categorías que conectaban con automatización e IA</h2>
 
         <div className={tableWrapClass}>
           <table className={tableClass}>
             <thead>
               <tr>
-                <th className={thClass}>Categoria</th>
+                <th className={thClass}>Categoría</th>
                 <th className={thClass}>Encaje operativo</th>
                 <th className={thClass}>Riesgo habitual</th>
                 <th className={thClass}>Criterio KAIRAS</th>
@@ -161,7 +170,7 @@ const ARTICLES: Record<string, Article> = {
         <h2 className={headingClass}>Primer piloto recomendado</h2>
 
         <p>
-          Si una pyme quiere usar Kit Digital para automatización con IA, el primer piloto debería ser pequeño y
+          Si una pyme quiere financiar una automatización con IA con una ayuda pública, el primer piloto debería ser pequeño y
           medible: elegir un flujo con volumen, registrar el antes, automatizar la parte repetida, mantener revisión
           humana y comparar tiempo recuperado, errores evitados y oportunidades no perdidas.
         </p>
@@ -176,8 +185,9 @@ const ARTICLES: Record<string, Article> = {
 
         <h3 className={questionClass}>¿Kit Digital sirve para automatización con IA?</h3>
         <p>
-          Puede servir si el proyecto encaja en una categoría vigente de digitalización y resuelve un proceso real.
-          Conviene confirmar siempre las condiciones oficiales antes de contratar o solicitar la ayuda.
+          Según Acelera pyme, las convocatorias del Programa Kit Digital han finalizado. Si se abre una nueva, podría
+          servir cuando el proyecto encaje en una de sus categorías y resuelva un proceso real; habrá que confirmar
+          las bases oficiales antes de contratar o solicitar la ayuda.
         </p>
 
         <h3 className={questionClass}>¿Qué proceso conviene automatizar primero con una ayuda?</h3>

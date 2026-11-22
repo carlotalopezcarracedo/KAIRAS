@@ -144,7 +144,7 @@ const FAQ_GROUPS: FAQGroup[] = [
       {
         question: '¿Trabajais solo en Galicia?',
         answer:
-          'KAIRAS tiene foco especial en Galicia y pymes gallegas, pero también trabaja con empresas de servicios en España. El enfoque local ayuda cuando hace falta cercania y contexto operativo.',
+          'KAIRAS tiene foco especial en Galicia y pymes gallegas, pero también trabaja con empresas de servicios en España. El enfoque local ayuda cuando hace falta cercanía y contexto operativo.',
       },
       {
         question: '¿Cuánto cuesta automatizar procesos con KAIRAS?',

@@ -5,10 +5,10 @@ const BlogPostInmobiliarias: React.FC = () => {
   return (
     <BlogPostLayout
       tags={['Inmobiliarias', 'Leads', 'CRM']}
-      title="Automatización para inmobiliarias: como no perder leads de portales y WhatsApp"
+      title="Automatización para inmobiliarias: cómo no perder leads de portales y WhatsApp"
       dateLabel="26 mayo 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="Tus leads inmobiliarios entran por varios canales y se pierden por el camino?"
+      ctaEyebrow="¿Tus leads inmobiliarios entran por varios canales y se pierden por el camino?"
       ctaLabel="Ordenar mis leads"
       relatedResources={[
         { href: '/crm-pymes-seguimiento-clientes/', label: 'CRM para pymes' },

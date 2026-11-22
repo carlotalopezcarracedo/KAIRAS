@@ -198,7 +198,7 @@ const BlogPostPierdenClientes: React.FC = () => {
             </div>
 
             <div className="mt-16 pt-12 border-t border-white/10">
-              <p className="text-xs font-bold uppercase tracking-widest text-slate-500 mb-6">Quieres detectar donde se pierden tus leads antes de firmar?</p>
+              <p className="text-xs font-bold uppercase tracking-widest text-slate-500 mb-6">¿Quieres detectar dónde se pierden tus leads antes de firmar?</p>
               <a
                 href="/contacto/"
                 className="inline-flex items-center justify-center gap-3 bg-white text-black px-10 py-5 rounded-xl font-black text-sm tracking-widest uppercase hover:shadow-[0_0_40px_rgba(255,255,255,0.3)] hover:scale-105 transition-all"

@@ -20,7 +20,7 @@ const services = [
   },
   {
     title: 'Automatización de WhatsApp',
-    desc: 'Respuestas, filtrado y seguimiento comercial sin perder cercania con el cliente.',
+    desc: 'Respuestas, filtrado y seguimiento comercial sin perder cercanía con el cliente.',
     href: '/automatizacion-whatsapp-empresas/',
   },
   {

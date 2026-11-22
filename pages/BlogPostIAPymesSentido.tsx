@@ -5,10 +5,10 @@ const BlogPostIAPymesSentido: React.FC = () => {
   return (
     <BlogPostLayout
       tags={['IA', 'Pymes', 'Procesos']}
-      title="IA para pymes: cuando tiene sentido aplicarla y cuando no"
+      title="IA para pymes: cuándo tiene sentido aplicarla y cuándo no"
       dateLabel="19 mayo 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="Quieres saber si la IA tiene sentido en tu operativa real?"
+      ctaEyebrow="¿Quieres saber si la IA tiene sentido en tu operativa real?"
       ctaLabel="Analizar mi caso"
       relatedResources={[
         { href: '/ia-empresas/', label: 'IA para empresas' },

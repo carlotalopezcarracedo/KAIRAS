@@ -8,7 +8,7 @@ const BlogPostMensajesAutomaticos: React.FC = () => {
       title="Mensajes automáticos a clientes: cuándo ayudan y cuándo molestan"
       dateLabel="26 mayo 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="Quieres automatizar mensajes sin perder cercania con tus clientes?"
+      ctaEyebrow="¿Quieres automatizar mensajes sin perder cercanía con tus clientes?"
       ctaLabel="Revisar mis mensajes"
       relatedResources={[
         { href: '/automatizacion-whatsapp-empresas/', label: 'WhatsApp para empresas' },

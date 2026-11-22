@@ -8,7 +8,7 @@ const BlogPostGimnasios: React.FC = () => {
       title="Automatización para gimnasios: altas, renovaciones y seguimiento de socios"
       dateLabel="4 junio 2026"
       readTime="8 min de lectura"
-      ctaEyebrow="Tu gimnasio gestiona altas, renovaciones y WhatsApp a mano?"
+      ctaEyebrow="¿Tu gimnasio gestiona altas, renovaciones y WhatsApp a mano?"
       ctaLabel="Ordenar mi gimnasio"
       relatedResources={[
         { href: '/crm-pymes-seguimiento-clientes/', label: 'CRM y seguimiento' },
@@ -31,7 +31,7 @@ const BlogPostGimnasios: React.FC = () => {
       </h2>
 
       <p>
-        Muchos centros funcionan con una mezcla de WhatsApp, hojas de calculo, software de reservas y memoria del equipo.
+        Muchos centros funcionan con una mezcla de WhatsApp, hojas de cálculo, software de reservas y memoria del equipo.
         Mientras el volumen es pequeño, parece suficiente.
         Cuando crece, aparecen huecos.
       </p>
@@ -51,7 +51,7 @@ const BlogPostGimnasios: React.FC = () => {
       </p>
 
       <h2 className="text-xl sm:text-2xl font-black uppercase tracking-normal text-white pt-4">
-        Automatización para gimnasios: que procesos empezar primero
+        Automatización para gimnasios: qué procesos empezar primero
       </h2>
 
       <h3 className="text-base font-black uppercase tracking-wider text-white/80 pt-2">

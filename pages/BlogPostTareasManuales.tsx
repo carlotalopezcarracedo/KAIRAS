@@ -149,7 +149,7 @@ const BlogPostTareasManuales: React.FC = () => {
                 href="/contacto/"
                 className="inline-flex items-center justify-center gap-3 bg-white text-black px-10 py-5 rounded-xl font-black text-sm tracking-widest uppercase hover:shadow-[0_0_40px_rgba(255,255,255,0.3)] hover:scale-105 transition-all"
               >
-                Solicitar diagnóstico gratuito
+                Solicitar chequeo gratuito
                 <ArrowRight className="w-4 h-4" />
               </a>
             </div>

@@ -47,6 +47,7 @@ export const HEAD_BLOCK = `<!-- kairas:head-tags:start (generado por scripts/syn
     // (googlefc.showRevocationMessage). Si la CMP no llega a cargar, se explica qué hacer.
     (function(w,d){
       var MSG='No se ha podido abrir el panel de privacidad. Si usas un bloqueador de anuncios o de scripts, desactívalo para kairas.es y vuelve a intentarlo, o borra las cookies de este sitio desde tu navegador.';
+      var MSG_HIDDEN='El panel de privacidad no está disponible en este momento. Para retirar tu consentimiento, borra las cookies de kairas.es desde tu navegador o escríbenos a carlota.kairas@gmail.com.';
       function notice(btn,text){
         var id=btn.getAttribute('aria-describedby'),el=id&&d.getElementById(id);
         if(!el){
@@ -65,7 +66,11 @@ export const HEAD_BLOCK = `<!-- kairas:head-tags:start (generado por scripts/syn
         var timer=setTimeout(function(){if(done)return;done=true;btn.removeAttribute('aria-busy');notice(btn,MSG);},5000);
         w.googlefc.callbackQueue.push(function(){
           if(done)return;done=true;clearTimeout(timer);btn.removeAttribute('aria-busy');
-          try{w.googlefc.showRevocationMessage();}catch(err){notice(btn,MSG);}
+          try{w.googlefc.showRevocationMessage();}catch(err){notice(btn,MSG);return;}
+          // Si Google no llega a mostrar el mensaje (displayStatus distinto de «visible»), explicarlo.
+          setTimeout(function(){
+            try{w.__tcfapi('ping',2.2,function(p){if(!p||p.displayStatus!=='visible')notice(btn,MSG_HIDDEN);});}catch(err){notice(btn,MSG_HIDDEN);}
+          },3000);
         });
       });
     })(window,document);
@@ -73,16 +78,40 @@ export const HEAD_BLOCK = `<!-- kairas:head-tags:start (generado por scripts/syn
     <meta name="google-adsense-account" content="${ADSENSE_CLIENT}" />
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>
     <script>
-    // Google Tag Manager diferido: tras load (en tiempo ocioso) o en la primera interacción.
+    // Google Tag Manager (GA4) en Consent Mode BÁSICO: solo se carga cuando la persona ha concedido
+    // analytics_storage en la CMP de Google. Sin consentimiento no se envía ninguna petición de medición.
+    // Además se difiere: tras load (en tiempo ocioso) o en la primera interacción.
     (function(w,d){
-      var loaded=false;w.dataLayer=w.dataLayer||[];
+      var loaded=false,granted=false,ready=false;w.dataLayer=w.dataLayer||[];
       function loadGtm(){
-        if(loaded)return;loaded=true;
+        if(loaded||!granted||!ready)return;loaded=true;
         w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
         var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';d.head.appendChild(j);
       }
-      ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,loadGtm,{once:true,passive:true});});
-      w.addEventListener('load',function(){(w.requestIdleCallback||function(cb){setTimeout(cb,1500);})(loadGtm,{timeout:3000});});
+      function grant(){granted=true;loadGtm();}
+      function markReady(){ready=true;loadGtm();}
+      // 1) API oficial de la CMP: valores de Consent Mode calculados por Google (1 = GRANTED).
+      function checkCmp(){
+        try{
+          var v=w.googlefc.getGoogleConsentModeValues();
+          var GRANTED=(w.googlefc.ConsentModePurposeStatusEnum||{}).GRANTED||1;
+          if(v&&v.analyticsStoragePurposeConsentStatus===GRANTED)grant();
+        }catch(e){}
+      }
+      w.googlefc.callbackQueue.push({'CONSENT_MODE_DATA_READY':checkCmp});
+      // Volver a comprobar cuando la persona decide o cambia su decisión en el mensaje.
+      w.googlefc.callbackQueue.push({'CONSENT_API_READY':function(){
+        try{w.__tcfapi('addEventListener',2.2,function(tc,ok){
+          if(ok&&tc&&(tc.eventStatus==='useractioncomplete'||tc.eventStatus==='tcloaded'))w.googlefc.callbackQueue.push({'CONSENT_MODE_DATA_READY':checkCmp});
+        });}catch(e){}
+      }});
+      // 2) Respaldo: actualización de Consent Mode enviada a la capa de datos.
+      function fromDataLayer(a){if(a&&a[0]==='consent'&&a[1]==='update'&&a[2]&&a[2].analytics_storage==='granted')grant();}
+      for(var i=0;i<w.dataLayer.length;i++)fromDataLayer(w.dataLayer[i]);
+      var push=w.dataLayer.push;
+      w.dataLayer.push=function(){for(var k=0;k<arguments.length;k++)fromDataLayer(arguments[k]);return push.apply(w.dataLayer,arguments);};
+      ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,markReady,{once:true,passive:true});});
+      w.addEventListener('load',function(){(w.requestIdleCallback||function(cb){setTimeout(cb,1500);})(markReady,{timeout:3000});});
     })(window,document);
     </script>
     <!-- kairas:head-tags:end -->`;

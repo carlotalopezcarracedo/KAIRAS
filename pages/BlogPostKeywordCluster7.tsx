@@ -28,7 +28,7 @@ const ARTICLES: Record<string, Article> = {
     title: 'HubSpot con IA para pymes: CRM, seguimiento y automatización con criterio',
     dateLabel: '24 agosto 2026',
     readTime: '9 min de lectura',
-    ctaEyebrow: 'Tu CRM registra datos, pero no empuja el seguimiento?',
+    ctaEyebrow: '¿Tu CRM registra datos, pero no empuja el seguimiento?',
     ctaLabel: 'Ordenar mi CRM',
     relatedResources: [
       { href: '/crm-pymes-seguimiento-clientes/', label: 'CRM y seguimiento' },
@@ -97,7 +97,7 @@ const ARTICLES: Record<string, Article> = {
           pero no la convierte automáticamente en ventas ordenadas.
         </p>
 
-        <h2 className={headingClass}>HubSpot, hoja de calculo o CRM simple: como decidir</h2>
+        <h2 className={headingClass}>HubSpot, hoja de cálculo o CRM simple: cómo decidir</h2>
 
         <div className={tableWrapClass}>
           <table className={tableClass}>
@@ -111,7 +111,7 @@ const ARTICLES: Record<string, Article> = {
             </thead>
             <tbody>
               <tr>
-                <td className={tdClass}>Hoja de calculo</td>
+                <td className={tdClass}>Hoja de cálculo</td>
                 <td className={tdClass}>Hay pocos leads y una sola persona gestiona todo.</td>
                 <td className={tdClass}>Versiones duplicadas y seguimiento manual.</td>
                 <td className={tdClass}>Definir estados y responsables.</td>
@@ -120,7 +120,7 @@ const ARTICLES: Record<string, Article> = {
                 <td className={tdClass}>CRM simple</td>
                 <td className={tdClass}>Hace falta ordenar contactos y tareas sin mucha complejidad.</td>
                 <td className={tdClass}>Quedarse corto si entran muchos canales.</td>
-                <td className={tdClass}>Automatizar recordatorios basicos.</td>
+                <td className={tdClass}>Automatizar recordatorios básicos.</td>
               </tr>
               <tr>
                 <td className={tdClass}>HubSpot con IA</td>
@@ -150,7 +150,7 @@ const ARTICLES: Record<string, Article> = {
 
         <p>
           No empieces configurando todo el CRM. Empieza por un flujo: entrada de lead, resumen, estado, responsable,
-          proxima acción y recordatorio si no hay respuesta. Si ese flujo se cumple, después puedes ampliar a
+          próxima acción y recordatorio si no hay respuesta. Si ese flujo se cumple, después puedes ampliar a
           automatizaciones más avanzadas.
         </p>
 
@@ -170,7 +170,7 @@ const ARTICLES: Record<string, Article> = {
 
         <h3 className={questionClass}>¿Qué debería configurar primero en HubSpot?</h3>
         <p>
-          Primero configura el proceso comercial mínimo: origen del lead, estado, responsable, proxima acción y
+          Primero configura el proceso comercial mínimo: origen del lead, estado, responsable, próxima acción y
           fecha de seguimiento. La IA y las automatizaciones deben apoyar ese flujo, no sustituirlo.
         </p>
 

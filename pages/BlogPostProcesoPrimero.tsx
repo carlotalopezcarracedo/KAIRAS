@@ -113,7 +113,7 @@ const BlogPostProcesoPrimero: React.FC = () => {
 
               <h3 className="text-lg font-black uppercase tracking-wider text-white">2. Coste de no hacerlo bien</h3>
               <p>
-                Pregunta directa: que pierdes cuando ese proceso falla?
+                Pregunta directa: ¿qué pierdes cuando ese proceso falla?
                 Tiempo, leads, citas, cobros, experiencia cliente.
                 Donde la perdida sea mayor, ahí esta la prioridad.
               </p>
@@ -231,7 +231,7 @@ const BlogPostProcesoPrimero: React.FC = () => {
             </div>
 
             <div className="mt-16 pt-12 border-t border-white/10">
-              <p className="text-xs font-bold uppercase tracking-widest text-slate-500 mb-6">Quieres que te ayudemos a elegir ese primer proceso con criterio de negocio?</p>
+              <p className="text-xs font-bold uppercase tracking-widest text-slate-500 mb-6">¿Quieres que te ayudemos a elegir ese primer proceso con criterio de negocio?</p>
               <a
                 href="/contacto/"
                 className="inline-flex items-center justify-center gap-3 bg-white text-black px-10 py-5 rounded-xl font-black text-sm tracking-widest uppercase hover:shadow-[0_0_40px_rgba(255,255,255,0.3)] hover:scale-105 transition-all"
