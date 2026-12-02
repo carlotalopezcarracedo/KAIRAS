@@ -2,7 +2,7 @@
 
 > Complete reference about KAIRAS, automation and applied AI for service SMEs in Galicia and Spain. Short version: [llms.txt](https://kairas.es/llms.txt).
 
-Generated: 2026-11-22
+Generated: 2026-12-02
 
 <!-- Source: https://kairas.es/llms.txt -->
 
@@ -207,6 +207,7 @@ KAIRAS está en Galicia y trabaja con pymes de servicios gallegas (Vigo, Ponteve
 
 - Faro de Vigo, 5 de agosto de 2026: [Carlota López acerca la inteligencia artificial a pequeñas y medianas empresas](https://www.farodevigo.es/deza-tabeiros-montes/2026/08/05/carlota-lopez-acerca-inteligencia-artificial-a-pequenas-medianas-empresas-133124217.html)
 - Radio Estrada, 14 de agosto de 2026: [entrevista sobre KAIRAS y la IA aplicada a pymes](https://kairas.es/prensa/)
+- UNED Pontevedra y ADEC, 27 de noviembre de 2026: [charla «De la carpeta a la imprenta: cuando la IA cambia la historia de un libro», sobre IA aplicada al sector editorial](https://kairas.es/prensa/#uned-portas-2026-11-27), en el Seminario de IA de Portas ([grabación en YouTube, desde 1:16:03](https://www.youtube.com/watch?v=RF-t_nipqV0&t=4563s))
 
 ### Descripción recomendada para citar
 

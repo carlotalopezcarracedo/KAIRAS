@@ -438,6 +438,44 @@ const PRESS_MENTIONS = [
     datePublished: '2026-08-14',
     publisher: { '@type': 'Organization', name: 'Radio Estrada' },
     about: { '@id': PERSON_ID }
+  },
+  {
+    '@type': 'VideoObject',
+    name: 'De la carpeta a la imprenta: cuando la IA cambia la historia de un libro',
+    description:
+      'Charla de Carlota López Carracedo sobre inteligencia artificial aplicada al sector editorial en el Seminario de IA (taller práctico) de ADEC y UNED Pontevedra en Portas. Grabación completa del seminario; la charla empieza en 1:16:03.',
+    url: 'https://www.youtube.com/watch?v=RF-t_nipqV0',
+    embedUrl: 'https://www.youtube.com/embed/RF-t_nipqV0',
+    thumbnailUrl: `${SITE_ORIGIN}/charla-uned-portas-ia-sector-editorial-2026-11-27.webp`,
+    uploadDate: '2026-11-30T08:05:41Z',
+    duration: 'PT2H4M5S',
+    inLanguage: 'es-ES',
+    publisher: {
+      '@type': 'Organization',
+      name: 'ADEC, Asociación para el Desarrollo Educativo y Cultural',
+      url: 'https://www.youtube.com/@ADEC.Asociacion'
+    },
+    hasPart: {
+      '@type': 'Clip',
+      name: 'Carlota López Carracedo: De la carpeta a la imprenta',
+      startOffset: 4563,
+      endOffset: 7445,
+      url: 'https://www.youtube.com/watch?v=RF-t_nipqV0&t=4563s'
+    },
+    recordedAt: {
+      '@type': 'Event',
+      name: 'Seminario sobre Inteligencia Artificial. Taller práctico',
+      startDate: '2026-11-27',
+      eventAttendanceMode: 'https://schema.org/MixedEventAttendanceMode',
+      location: {
+        '@type': 'Place',
+        name: 'Aula Universitaria de la UNED en Portas',
+        address: { '@type': 'PostalAddress', addressLocality: 'Portas', addressRegion: 'Pontevedra', addressCountry: 'ES' }
+      },
+      organizer: { '@type': 'Organization', name: 'ADEC, Asociación para el Desarrollo Educativo y Cultural' },
+      performer: { '@id': PERSON_ID }
+    },
+    about: { '@id': PERSON_ID }
   }
 ];
 

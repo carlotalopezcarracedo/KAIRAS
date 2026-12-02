@@ -11,9 +11,44 @@ export type PressItem = {
   audioSrc?: string;
   allowDownload?: boolean;
   transcript?: string;
+  /** Etiqueta del tipo de aparición (por defecto: Radio, Prensa o Vídeo). */
+  kindLabel?: string;
+  /** Vídeo de YouTube. Se carga solo cuando la persona pulsa «Reproducir». */
+  video?: {
+    youtubeId: string;
+    /** Segundo en el que empieza la intervención de Carlota dentro de la grabación. */
+    startSeconds?: number;
+    /** Imagen propia (en /public) que se muestra antes de cargar YouTube. */
+    poster: string;
+    posterAlt: string;
+    durationLabel: string;
+  };
 };
 
 export const pressItems: PressItem[] = [
+  {
+    id: 'uned-portas-2026-11-27',
+    type: 'video',
+    kindLabel: 'Charla',
+    outlet: 'UNED Pontevedra · ADEC',
+    section: 'Seminario de IA · Taller práctico · Aula Universitaria de Portas',
+    date: '2026-11-27',
+    title: 'De la carpeta a la imprenta: cuando la IA cambia la historia de un libro',
+    excerpt:
+      'Taller práctico sobre inteligencia artificial aplicada al sector editorial. A partir de un caso ficticio, un libro ya aprobado y una carpeta de documentos sin revisar, Carlota mostró en directo cómo la IA investiga y cita cada fuente, cómo un programa independiente comprueba esas citas y recalcula la producción, y por qué las decisiones editoriales siguen siendo de las personas.',
+    sourceLabel:
+      'Grabación completa del seminario en el canal de ADEC. Intervienen Santiago Boullosa Moure, Conchi Marcos Ramos y Carlota López Carracedo.',
+    url: 'https://www.youtube.com/watch?v=RF-t_nipqV0&t=4563s',
+    video: {
+      youtubeId: 'RF-t_nipqV0',
+      // La intervención de Carlota empieza en 1:16:03 de la grabación del seminario.
+      startSeconds: 4563,
+      poster: '/charla-uned-portas-ia-sector-editorial-2026-11-27.webp',
+      posterAlt:
+        'Portada de la charla «De la carpeta a la imprenta. Cuando la IA cambia la historia de un libro», de Carlota López Carracedo, en el seminario de IA de ADEC y UNED Pontevedra en Portas',
+      durationLabel: '2 h 4 min',
+    },
+  },
   {
     id: 'radio-estrada-2026-08-14',
     type: 'audio',

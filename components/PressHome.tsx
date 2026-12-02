@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Mic2, Newspaper } from 'lucide-react';
+import { ArrowRight, Mic2, Newspaper, Presentation } from 'lucide-react';
 import { formatPressDate, pressItems } from '../lib/press';
 
 const PressHome: React.FC = () => {
@@ -24,17 +24,17 @@ const PressHome: React.FC = () => {
             </a>
           </div>
 
-          <div className="mt-8 grid gap-3 sm:grid-cols-2">
+          <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {pressItems.map((item) => (
-              <div key={item.id} className="flex items-center gap-4 rounded-2xl border border-white/[0.07] bg-black/20 px-5 py-4">
+              <a key={item.id} href={`/prensa/#${item.id}`} className="flex items-center gap-4 rounded-2xl border border-white/[0.07] bg-black/20 px-5 py-4 transition-colors hover:border-cyber-purple/40">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/[0.04] text-cyber-cyan">
-                  {item.type === 'audio' ? <Mic2 className="h-4 w-4" /> : <Newspaper className="h-4 w-4" />}
+                  {item.type === 'audio' ? <Mic2 className="h-4 w-4" /> : item.type === 'video' ? <Presentation className="h-4 w-4" /> : <Newspaper className="h-4 w-4" />}
                 </span>
                 <div className="min-w-0">
                   <p className="font-bold text-white">{item.outlet}</p>
                   <p className="mt-1 text-xs text-slate-400">{formatPressDate(item.date)}</p>
                 </div>
-              </div>
+              </a>
             ))}
           </div>
         </div>

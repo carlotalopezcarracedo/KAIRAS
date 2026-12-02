@@ -88,12 +88,12 @@ const SobreCarlota: React.FC = () => {
                   <p className="text-xs font-bold uppercase tracking-widest text-cyber-purple mb-2">
                     {item.outlet} · {formatPressDate(item.date)}
                   </p>
-                  {item.url ? (
+                  {item.type === 'article' && item.url ? (
                     <a href={item.url} target="_blank" rel="noopener" className="text-base font-bold hover:text-cyber-purple transition-colors">
                       {item.title}
                     </a>
                   ) : (
-                    <a href="/prensa/" className="text-base font-bold hover:text-cyber-purple transition-colors">{item.title}</a>
+                    <a href={`/prensa/#${item.id}`} className="text-base font-bold hover:text-cyber-purple transition-colors">{item.title}</a>
                   )}
                 </li>
               ))}

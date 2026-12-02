@@ -18,7 +18,7 @@ const Prensa: React.FC = () => {
               KAIRAS en los medios
             </h1>
             <p className="mx-auto mt-7 max-w-3xl text-base font-light leading-7 text-slate-400 sm:text-lg sm:leading-8">
-              Conversaciones sobre automatización, inteligencia artificial y cómo mejorar la operativa de pequeñas y medianas empresas.
+              Entrevistas y charlas sobre automatización, inteligencia artificial aplicada y cómo mejorar la operativa de las empresas.
             </p>
           </div>
         </header>
